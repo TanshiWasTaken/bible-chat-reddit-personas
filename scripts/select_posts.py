@@ -1,7 +1,8 @@
 """Select 100 distinct, high-signal posts from the 150 candidates.
 
 Usage:
-    python scripts/select_posts.py
+    python scripts/select_posts.py            # keeps existing slots, refills excluded ones
+    python scripts/select_posts.py --fresh    # full reselection (only before any persona exists)
 
 Reads data/filtered/candidates.json plus the local raw text (data/raw/, never committed),
 scores each post for persona signal, tags faith and app stances, and greedily picks 100
@@ -48,6 +49,16 @@ MANUAL_EXCLUDE = {
     "1yba6dy": "open letter of advice to others, not the poster's own problem",
     "1ybwbp9": "poster lives outside the US; story is distinctive enough to identify",
 }
+# Added after reading the source posts for persona_021–040 (see DECISIONS.md D10).
+MANUAL_EXCLUDE_BATCH_02 = {
+    "1un6xni": "non-US cue ('in my country' legal age 18); also names a real person",
+    "1rjwg5s": "non-US cue (summer in March, southern hemisphere)",
+    "1rkfg0d": "active medical/substance crisis with ambiguous self-harm wording",
+    "1spj5ry": "sexual abuse in a church youth setting, possible minor at the time; multi-part story linked to the poster's profile",
+    "1xmjdhs": "possible minor (online school, lives with parents); too little detail to rule out",
+    "1veqy8b": "poster has since moved outside the US",
+}
+MANUAL_EXCLUDE.update(MANUAL_EXCLUDE_BATCH_02)
 
 HELP_RE = re.compile(r"\?|\b(advice|what (do|should) i do|help me|any tips|how do i|please pray)\b", re.I)
 EMOTION_RE = re.compile(
@@ -223,11 +234,46 @@ def interleave(chosen: list) -> list:
     return ordered
 
 
+def refill(previous: list, pool: list) -> list:
+    """Keep every existing slot whose post is still eligible; fill only the vacated slots.
+
+    Personas are written against persona_ids, so once a slot is published it must not
+    move. Each vacated slot gets the best remaining post of the same segment, scored
+    with the same diversity penalties as greedy_select against the kept posts.
+    """
+    by_id = {c["id"]: c for c in pool}
+    kept = [by_id.get(p["id"]) for p in previous]
+    counts = {k: Counter(c[k] for c in kept if c) for k in
+              ("primary_theme", "subreddit", "faith_stance", "app_stance")}
+    used = {c["id"] for c in kept if c}
+    out = []
+    for slot, c in zip(previous, kept):
+        if c is None:
+            options = [r for r in pool if r["id"] not in used and r["segment"] == slot["segment"]
+                       and counts["subreddit"][r["subreddit"]] < MAX_PER_SUBREDDIT]
+            if not options:
+                raise SystemExit(f"no replacement left for {slot['persona_id']} ({slot['segment']})")
+            c = max(options, key=lambda r: (
+                r["signal_score"]
+                - 0.6 * counts["primary_theme"][r["primary_theme"]]
+                - 0.15 * counts["faith_stance"][r["faith_stance"]]
+                - 0.15 * counts["app_stance"][r["app_stance"]], r["id"]))
+            used.add(c["id"])
+            for key in counts:
+                counts[key][c[key]] += 1
+            print(f"  {slot['persona_id']}: replaced {slot['id']} -> {c['id']}")
+        out.append({"persona_id": slot["persona_id"], **c})
+    return out
+
+
 def main() -> int:
     cands = read_json(CANDIDATES_PATH)
     pool, excluded = enrich(cands, load_raw())
-    chosen = interleave(greedy_select(pool))
-    out = [{"persona_id": f"persona_{i:03d}", **c} for i, c in enumerate(chosen, start=1)]
+    if SELECTED_PATH.exists() and "--fresh" not in sys.argv:
+        out = refill(read_json(SELECTED_PATH), pool)          # stable: published slots never move
+    else:
+        chosen = interleave(greedy_select(pool))
+        out = [{"persona_id": f"persona_{i:03d}", **c} for i, c in enumerate(chosen, start=1)]
     write_json(SELECTED_PATH, out)
 
     print(f"candidates: {len(cands)}; excluded: {dict(excluded)}; pool: {len(pool)}; selected: {len(out)}")
