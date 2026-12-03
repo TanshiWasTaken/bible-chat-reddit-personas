@@ -41,31 +41,37 @@ Bible Chat screens and funnel interactions** — not generic demographic sketche
 
 ## Persona structure — three strictly separated layers
 
-Every persona file must keep these layers apart. Never mix a fact into an inference or an
-inference into a fact.
+All personas live in one file, `output/personas.json` (a JSON array ordered
+`persona_001` … `persona_100`). Each persona uses exactly this schema:
 
-1. **`grounded_facts`** — taken only from the post: struggles, emotional tone, situation,
-   and specific cues. Each cue has a stable id (`c1`, `c2`, …) and a short paraphrase.
-   Nothing here may be guessed.
-2. **`inferred_profile`** + **`assumptions`** — every field states whether it is
-   `inferred` (with the cue ids it is inferred from and the reasoning) or `assumed`
-   (no direct evidence; stated explicitly as an assumption, with why it is reasonable).
-3. **`funnel_hypotheses`** — predicted reactions mapped to concrete Bible Chat interactions.
-   Every hypothesis cites the cue ids that drive it and carries a confidence (`low` /
-   `medium` / `high`). Required touchpoints:
-   - `ad_hook` — hook vs. ignore (and which angle would hook)
-   - `onboarding.denomination`
-   - `onboarding.bible_version`
-   - `onboarding.struggle_prompts`
-   - `onboarding.widgets`
-   - `ai_scripture_chat`
-   - `daily_plans`
-   - `prayers`
-   - `monetization.free_tier`
-   - `monetization.trial_7day`
-   - `monetization.soft_paywall`
+```
+persona_id, title, category_tags          # category_tags[0] = segment
+source_proof: { url, subreddit, posted_date_utc, language, region_context }
+grounded_facts: { primary_struggles, emotional_state, situation_summary, key_cues_from_post }
+inferred_profile: { life_stage_and_identity, faith_and_ai_stance }
+bible_chat_funnel_hypotheses: {
+  ad_reaction: { resonates_with, friction_or_rejection },
+  onboarding_and_chat_reaction: { resonates_with, friction_or_rejection },
+  paywall_and_trial_reaction: { likely_behavior }
+}
+assumptions: [ ... ]
+```
+
+Keep the layers apart. Never mix a fact into an inference or an inference into a fact.
+
+1. **`grounded_facts`** — taken only from the post. Each item in `key_cues_from_post` starts
+   with a stable cue id (`C1: …`, `C2: …`) and is a short paraphrase. Nothing here is guessed.
+2. **`inferred_profile`** + **`assumptions`** — each statement is marked `Inferred:` (with
+   the cue ids it rests on) or `Assumed:` (no direct evidence). `assumptions` lists every
+   gap explicitly.
+3. **`bible_chat_funnel_hypotheses`** — every item cites at least one existing cue id and
+   ends with `Confidence: low|medium|high.` Across the three groups, cover the concrete
+   touchpoints: ad hooks; the ~20-step onboarding (denomination, Bible version, struggle
+   prompts, widgets); AI scripture chat; daily plans and prayers where relevant; free tier,
+   7-day trial, and the soft paywall at $4.99/week, $12.99/month, $59.99/year.
 
 A hypothesis with no cue reference is invalid. A cue that drives nothing is fine.
+Ages appear only as ranges ("early 30s"), never as exact numbers.
 
 ## Code rules
 
@@ -76,7 +82,7 @@ A hypothesis with no cue reference is invalid. A cue that drives nothing is fine
   paths/constants in `scripts/config.py`).
 - Raw data goes to `data/raw/` only. `data/raw/` is gitignored and is **never committed**.
 - Sanitised, PII-free intermediate data goes to `data/filtered/`.
-- Personas go to `output/personas/`; the viewer goes to `output/viewer/`.
+- Personas go to `output/personas.json`; the viewer goes to `output/viewer/`.
 - Prefer the standard library; add a dependency only with a reason, pinned in
   `requirements.txt`.
 

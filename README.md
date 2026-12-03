@@ -11,13 +11,15 @@ daily plans, prayers, and the free tier / 7-day trial / soft paywall.
 
 ## What a persona looks like
 
-Every persona separates three layers:
+All personas are stored in `output/personas.json`. The exact schema is in
+[CLAUDE.md](CLAUDE.md#persona-structure--three-strictly-separated-layers). Every persona
+separates three layers:
 
 | Layer | Contains | Source |
 |---|---|---|
-| `grounded_facts` | struggles, emotional tone, situation, cues `c1…cn` | the post only |
-| `inferred_profile` + `assumptions` | age range, faith stage, denomination, church involvement, tech habits, price sensitivity — each marked `inferred` (with cue ids) or `assumed` (with reason) | reasoning |
-| `funnel_hypotheses` | predicted reaction per touchpoint, confidence, cue ids | reasoning tied to cues |
+| `grounded_facts` | primary struggles, emotional state, situation summary, cues `C1…Cn` | the post only |
+| `inferred_profile` + `assumptions` | life stage and identity, faith and AI stance (each marked `Inferred:` with cue ids or `Assumed:`), plus a list of explicit assumptions | reasoning |
+| `bible_chat_funnel_hypotheses` | ad reaction, onboarding and chat reaction, paywall and trial behaviour, each with cue ids and a confidence | reasoning tied to cues |
 
 Source metadata is limited to **post URL, subreddit, UTC date**.
 
@@ -40,7 +42,7 @@ data/
   raw/               # gitignored, never committed
   filtered/          # PII-free candidate index (id, url, subreddit, utc date, tags)
 output/
-  personas/          # p001.json … p100.json + personas.jsonl
+  personas.json      # persona_001 … persona_100 in one JSON array
   viewer/            # static persona browser
 docs/                # schema reference, validation report
 ```
@@ -56,7 +58,7 @@ Each step ends in a commit only when it works and passes its checks.
 | 2–3 | Collection + filtering → ~150 candidates, drop-off report | `data: collect and filter candidate posts (n=…)` |
 | 4 | Balanced selection of 100 posts | `data: select 100 posts by segment quota` |
 | 5 | Persona schema + validator | `validate: persona schema, cue refs, PII scan` |
-| 6–15 | Personas in 10 batches of 10 | `personas: batch NN (pXXX–pYYY)` |
+| 6–10 | Personas in 5 batches of 20 | `personas: batch NN (persona_XXX–persona_YYY)` |
 | 16 | Full validation + mix report | `validate: full run, mix report` |
 | 17 | Viewer + final docs | `viewer: static persona browser; docs: final` |
 
