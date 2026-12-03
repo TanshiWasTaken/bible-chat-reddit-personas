@@ -65,6 +65,15 @@ MANUAL_EXCLUDE_BATCH_03 = {
     "1w32zg9": "poster's own suicidal thoughts in wording the regex misses ('if I end things')",
 }
 MANUAL_EXCLUDE.update(MANUAL_EXCLUDE_BATCH_03)
+# Added after reading the source posts for persona_061–080.
+MANUAL_EXCLUDE_BATCH_04 = {
+    "1w5rd61": "names the poster and alters; trauma and identity details distinctive enough to identify",
+    "1spej7l": "possible minor (middle-school timeline, no adult age given)",
+    "1spjwg5": "possible minor (class quiz, school nurse, calls mom from school)",
+    "1thoto4": "fundraising appeal naming two states and a specific custody/criminal case",
+    "1wgqlfq": "possible minor (homeschooled, lives with parents); father pastors a small church, identifying",
+}
+MANUAL_EXCLUDE.update(MANUAL_EXCLUDE_BATCH_04)
 
 HELP_RE = re.compile(r"\?|\b(advice|what (do|should) i do|help me|any tips|how do i|please pray)\b", re.I)
 EMOTION_RE = re.compile(
