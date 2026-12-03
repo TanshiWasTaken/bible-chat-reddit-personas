@@ -65,7 +65,9 @@ NON_US_CUES = re.compile(
     r"\bdenmark\b|\bdanish\b|\bsweden\b|\bnorway\b|\bfinland\b|\bthailand\b|\bmalaysia\b|"
     r"\bsingapore\b|\bindonesia\b|\bvietnam\b|\bclass 1[0-2]th\b|\b1[0-2]th class\b|"
     r"\b(using|use) (an? )?(ai|app|google|translator) to translate|\bgoogle translate\b|"
-    r"\bdon't speak english\b|\benglish is(n't| not) my (first|native|main) language\b)",
+    r"\bdon't speak english\b|\benglish is(n't| not) my (first|native|main) language\b|"
+    r"\benglish is my (second|third|2nd) language\b|\bnot a native english\b|\bwhilst\b|\blearnt\b|\bspelt\b|\bmaths\b|"
+    r"\b(usa|us) trip\b|\b(trip|travel\w*|flew|flying|visit\w*) (to|from) the (us|usa|states)\b)",
     re.IGNORECASE,
 )
 
@@ -82,7 +84,9 @@ MINOR_RE = re.compile(
 
 # --- Segment tagging ---------------------------------------------------------
 SCEPTIC_RE = re.compile(
-    r"\b(deconstruct\w*|doubt\w*|losing (my )?faith|lost (my )?faith|leaving (the )?(church|faith)|"
+    # Doubt only counts when it is about faith ("benefit of the doubt" is not scepticism).
+    r"\b(deconstruct\w*|doubt\w* (about |in )?(god|my faith|the faith|christianity|the bible|religion|jesus)|"
+    r"(faith|religious|spiritual) doubts?|doubting (my )?(faith|god|salvation)|losing (my )?faith|lost (my )?faith|leaving (the )?(church|faith)|"
     r"left the church|church hurt|religious trauma|purity culture|atheis\w*|agnostic|"
     r"don'?t believe|not sure (if )?i believe|is god real|eternal (torment|punishment)|unanswered prayer|"
     r"why would god|god is silent|spiritual abuse|hypocri\w*|problem of evil|"

@@ -137,9 +137,11 @@ Confidence rules:
   signal (any non-US cue drops; no US cue drops). Counts are in `docs/collection_report.md`.
 - **Minors and non-US:** curly apostrophes are normalised before matching (so "I’m 14" is
   caught); "I'm currently 17F", "freshman in HS" and grade mentions count as minors; other
-  countries, "class 12th", and translated or non-native-English posts count as non-US.
+  countries, "class 12th", translated or second-language-English posts, Commonwealth-only
+  spellings ("whilst", "learnt", "maths") and trips "to the USA" count as non-US.
 - **Segment tagging:** `sceptical` = r/Deconstruction, or ≥2 doubt/deconstruction phrases
-  *and* faith language (relationship "doubts" alone don't count); `faith_growth` = ≥2
+  *and* faith language (relationship "doubts" and "benefit of the doubt" don't count; doubt
+  must be about God, faith, the Bible or religion); `faith_growth` = ≥2
   faith-growth phrases, or ≥1 in a faith subreddit; else `struggle`. Generic words like
   "discipline" or "consistent" only count when tied to prayer, Bible, faith or church.
   Subreddit names are normalised to the configured casing (the archive may return e.g.
@@ -150,11 +152,13 @@ Confidence rules:
 - **Decision:** `scripts/select_posts.py` picks 100 of the 150 candidates into
   `data/filtered/selected_100.json`, which also fixes the persona id order.
 - **Excluded first:**
-  - Posts describing active suicidal intent or self-harm. A funnel and paywall analysis
-    is not an appropriate frame for someone in acute crisis.
+  - Posts describing the poster's own suicidal thoughts, attempts or self-harm, past or
+    present. A funnel and paywall analysis is not an appropriate frame for someone with
+    that history. Grief over another person's suicide is not excluded.
   - Posts that are not first-hand problems: announcements, debates, poems, testimonies
     addressed to others.
-  - A short manual-review list in the script, each id with its reason.
+  - A short manual-review list in the script, each id with its reason (e.g. a poster
+    living outside the US whose story is distinctive enough to identify).
 - **Signal score:** length near ~600 words, first-person density, emotional language, concrete
   detail (time spans, family, work, church), explicit help-seeking, app-relevant cues
   (scripture, prayer, AI/phone/online mentions), and theme breadth; small bonus for a strong

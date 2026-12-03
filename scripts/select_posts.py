@@ -25,11 +25,15 @@ SEGMENT_TARGETS = {"struggle": 40, "faith_growth": 35, "sceptical": 25}
 MAX_PER_SUBREDDIT = 20     # hard cap; theme/stance balance is a soft penalty below
 BROAD_THEMES = {"family_conflict", "money_work", "marriage", "dating_relationship"}
 
-# Posts describing active self-harm or suicidal intent are left out of the persona set:
-# a funnel/paywall analysis is not an appropriate frame for someone in acute crisis.
+# Posts describing the poster's own suicidal thoughts, attempts or self-harm (past or
+# present) are left out of the persona set: a funnel/paywall analysis is not an
+# appropriate frame for someone with that history. Grief over another person's suicide
+# is not excluded.
 ACUTE_RISK_RE = re.compile(
     r"\b(suicidal|kill myself|end my life|unalive|self[- ]harm\w*|cutting myself|"
-    r"want to die|don't want to (live|be alive)|\bsi\b|\bsh\b)",
+    r"(want|wanted|wanting) to die|don't want to (live|be alive)|\bsi\b|\bsh\b|"
+    r"attempted suicide|suicide attempt|tried to (kill|end) (myself|my life)|"
+    r"pulled the trigger|overdosed on purpose)",
     re.IGNORECASE,
 )
 # Not first-hand problem posts (announcements, sermons, debates, poems).
@@ -42,6 +46,7 @@ NOT_FIRST_HAND_RE = re.compile(
 MANUAL_EXCLUDE = {
     "1xzl8jt": "devotional written in God's voice, not a first-hand problem",
     "1yba6dy": "open letter of advice to others, not the poster's own problem",
+    "1ybwbp9": "poster lives outside the US; story is distinctive enough to identify",
 }
 
 HELP_RE = re.compile(r"\?|\b(advice|what (do|should) i do|help me|any tips|how do i|please pray)\b", re.I)

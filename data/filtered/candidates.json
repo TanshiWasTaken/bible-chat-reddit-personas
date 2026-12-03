@@ -34,7 +34,6 @@
     "created_utc": "2026-04-02T00:18:06Z",
     "segment": "faith_growth",
     "themes": [
-      "doubt_deconstruction",
       "marriage",
       "spiritual_growth"
     ],
@@ -240,7 +239,6 @@
     "themes": [
       "depression",
       "divorce_separation",
-      "doubt_deconstruction",
       "loneliness",
       "marriage",
       "money_work",
@@ -289,13 +287,30 @@
     "created_utc": "2026-01-02T09:00:03Z",
     "segment": "faith_growth",
     "themes": [
-      "doubt_deconstruction",
       "loneliness",
       "spiritual_growth"
     ],
     "us_signal": "strong",
     "faith_signal": true,
     "word_count": 582
+  },
+  {
+    "id": "1q1u8xv",
+    "url": "https://www.reddit.com/r/Christianity/comments/1q1u8xv/",
+    "subreddit": "Christianity",
+    "created_utc": "2026-01-02T09:25:31Z",
+    "segment": "faith_growth",
+    "themes": [
+      "anxiety",
+      "dating_relationship",
+      "depression",
+      "doubt_deconstruction",
+      "marriage",
+      "spiritual_growth"
+    ],
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 1528
   },
   {
     "id": "1r6xz8t",
@@ -473,30 +488,12 @@
     "themes": [
       "addiction",
       "anxiety",
-      "doubt_deconstruction",
       "loneliness",
       "spiritual_growth"
     ],
     "us_signal": "weak",
     "faith_signal": true,
     "word_count": 324
-  },
-  {
-    "id": "1sb0hg0",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1sb0hg0/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-04-03T01:52:40Z",
-    "segment": "faith_growth",
-    "themes": [
-      "anxiety",
-      "dating_relationship",
-      "grief",
-      "money_work",
-      "spiritual_growth"
-    ],
-    "us_signal": "strong",
-    "faith_signal": true,
-    "word_count": 959
   },
   {
     "id": "1thb0rq",
@@ -810,22 +807,6 @@
     "word_count": 1352
   },
   {
-    "id": "1ven0k6",
-    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1ven0k6/",
-    "subreddit": "ChristianMarriage",
-    "created_utc": "2026-08-03T19:16:05Z",
-    "segment": "sceptical",
-    "themes": [
-      "doubt_deconstruction",
-      "family_conflict",
-      "marriage",
-      "money_work"
-    ],
-    "us_signal": "weak",
-    "faith_signal": true,
-    "word_count": 1009
-  },
-  {
     "id": "1vr8374",
     "url": "https://www.reddit.com/r/ChristianMarriage/comments/1vr8374/",
     "subreddit": "ChristianMarriage",
@@ -839,6 +820,24 @@
     "us_signal": "weak",
     "faith_signal": true,
     "word_count": 435
+  },
+  {
+    "id": "1xla638",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1xla638/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-11-01T18:15:56Z",
+    "segment": "sceptical",
+    "themes": [
+      "dating_relationship",
+      "divorce_separation",
+      "doubt_deconstruction",
+      "health",
+      "marriage",
+      "spiritual_growth"
+    ],
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 1145
   },
   {
     "id": "1xz0lqj",
@@ -859,24 +858,6 @@
     "us_signal": "strong",
     "faith_signal": true,
     "word_count": 1429
-  },
-  {
-    "id": "1q1u8xv",
-    "url": "https://www.reddit.com/r/Christianity/comments/1q1u8xv/",
-    "subreddit": "Christianity",
-    "created_utc": "2026-01-02T09:25:31Z",
-    "segment": "sceptical",
-    "themes": [
-      "anxiety",
-      "dating_relationship",
-      "depression",
-      "doubt_deconstruction",
-      "marriage",
-      "spiritual_growth"
-    ],
-    "us_signal": "weak",
-    "faith_signal": true,
-    "word_count": 1528
   },
   {
     "id": "1spj5ry",
@@ -911,23 +892,6 @@
     "us_signal": "weak",
     "faith_signal": true,
     "word_count": 555
-  },
-  {
-    "id": "1plmevk",
-    "url": "https://www.reddit.com/r/Deconstruction/comments/1plmevk/",
-    "subreddit": "Deconstruction",
-    "created_utc": "2025-12-13T14:17:42Z",
-    "segment": "sceptical",
-    "themes": [
-      "anxiety",
-      "depression",
-      "doubt_deconstruction",
-      "grief",
-      "money_work"
-    ],
-    "us_signal": "strong",
-    "faith_signal": true,
-    "word_count": 414
   },
   {
     "id": "1qahz1y",
@@ -1088,6 +1052,20 @@
     "us_signal": "strong",
     "faith_signal": true,
     "word_count": 676
+  },
+  {
+    "id": "1w32zg9",
+    "url": "https://www.reddit.com/r/Deconstruction/comments/1w32zg9/",
+    "subreddit": "Deconstruction",
+    "created_utc": "2026-08-31T04:14:15Z",
+    "segment": "sceptical",
+    "themes": [
+      "doubt_deconstruction",
+      "loneliness"
+    ],
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 493
   },
   {
     "id": "1wfibt6",
@@ -1303,17 +1281,19 @@
     "word_count": 357
   },
   {
-    "id": "1rjhbyy",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1rjhbyy/",
+    "id": "1sbejow",
+    "url": "https://www.reddit.com/r/OpenChristian/comments/1sbejow/",
     "subreddit": "OpenChristian",
-    "created_utc": "2026-03-03T05:49:39Z",
+    "created_utc": "2026-04-03T14:05:24Z",
     "segment": "sceptical",
     "themes": [
-      "doubt_deconstruction"
+      "dating_relationship",
+      "doubt_deconstruction",
+      "spiritual_growth"
     ],
-    "us_signal": "strong",
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 735
+    "word_count": 243
   },
   {
     "id": "1t2rtyj",
@@ -1392,17 +1372,20 @@
     "word_count": 881
   },
   {
-    "id": "1r6uybj",
-    "url": "https://www.reddit.com/r/TrueChristian/comments/1r6uybj/",
-    "subreddit": "TrueChristian",
-    "created_utc": "2026-02-17T03:21:04Z",
+    "id": "1xz5lqn",
+    "url": "https://www.reddit.com/r/OpenChristian/comments/1xz5lqn/",
+    "subreddit": "OpenChristian",
+    "created_utc": "2026-11-18T04:06:27Z",
     "segment": "sceptical",
     "themes": [
-      "doubt_deconstruction"
+      "anxiety",
+      "divorce_separation",
+      "doubt_deconstruction",
+      "grief"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 120
+    "word_count": 459
   },
   {
     "id": "1sbood9",
@@ -1429,6 +1412,19 @@
     "us_signal": "strong",
     "faith_signal": false,
     "word_count": 332
+  },
+  {
+    "id": "1t3a1tf",
+    "url": "https://www.reddit.com/r/Anxiety/comments/1t3a1tf/",
+    "subreddit": "Anxiety",
+    "created_utc": "2026-05-04T06:53:06Z",
+    "segment": "struggle",
+    "themes": [
+      "anxiety"
+    ],
+    "us_signal": "strong",
+    "faith_signal": false,
+    "word_count": 211
   },
   {
     "id": "1thqm44",
@@ -1511,7 +1507,6 @@
     "themes": [
       "anxiety",
       "dating_relationship",
-      "doubt_deconstruction",
       "grief",
       "health",
       "loneliness",
@@ -1864,18 +1859,15 @@
     "word_count": 124
   },
   {
-    "id": "1v0uame",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1v0uame/",
+    "id": "1rjhbyy",
+    "url": "https://www.reddit.com/r/OpenChristian/comments/1rjhbyy/",
     "subreddit": "OpenChristian",
-    "created_utc": "2026-07-19T15:59:15Z",
+    "created_utc": "2026-03-03T05:49:39Z",
     "segment": "struggle",
-    "themes": [
-      "anxiety",
-      "doubt_deconstruction"
-    ],
-    "us_signal": "weak",
+    "themes": [],
+    "us_signal": "strong",
     "faith_signal": true,
-    "word_count": 557
+    "word_count": 735
   },
   {
     "id": "1x9j4q2",
@@ -2028,7 +2020,6 @@
     "created_utc": "2026-02-01T23:14:39Z",
     "segment": "struggle",
     "themes": [
-      "doubt_deconstruction",
       "health",
       "loneliness",
       "marriage"
@@ -2052,21 +2043,19 @@
     "word_count": 590
   },
   {
-    "id": "1xmopp1",
-    "url": "https://www.reddit.com/r/TrueOffMyChest/comments/1xmopp1/",
+    "id": "1w61vrb",
+    "url": "https://www.reddit.com/r/TrueOffMyChest/comments/1w61vrb/",
     "subreddit": "TrueOffMyChest",
-    "created_utc": "2026-11-03T09:41:15Z",
+    "created_utc": "2026-09-03T08:54:45Z",
     "segment": "struggle",
     "themes": [
-      "anxiety",
       "dating_relationship",
-      "grief",
-      "loneliness",
-      "money_work"
+      "depression",
+      "grief"
     ],
     "us_signal": "strong",
     "faith_signal": false,
-    "word_count": 1062
+    "word_count": 388
   },
   {
     "id": "1q1ssnh",
