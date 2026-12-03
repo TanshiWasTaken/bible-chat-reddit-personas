@@ -5554,5 +5554,1483 @@
       "Income assumed comfortable from her giving; not stated.",
       "Tagged sceptical by the selection because she is deconstructing church culture; her faith in Christ is intact."
     ]
+  },
+  {
+    "persona_id": "persona_081",
+    "title": "The mom who has parented solo for twelve years and now sleeps in the guest room when her husband finally comes home",
+    "category_tags": [
+      "struggle",
+      "marriage_strain",
+      "mental_load",
+      "working_mother",
+      "divorce_guilt",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/ChristianMarriage/comments/1wizioj/",
+      "subreddit": "r/ChristianMarriage",
+      "posted_date_utc": "2026-09-17",
+      "language": "en-US",
+      "region_context": "US: strong signal (youth sports, commuting, American idiom). Location not stated."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Constant arguing and days of silence now that her husband is home every day",
+        "Carrying the children, the house and a full-time job mostly alone for years",
+        "Forgiving the same hurts over and over without change",
+        "Believing God hates divorce while feeling she can't keep living this way"
+      ],
+      "emotional_state": "Exhausted and lost. 'I'm drowning too' is the line she repeats.",
+      "situation_summary": "A woman in her early 30s who has been with her husband since they were teenagers; they had their first child while still in high school. For about twelve years he worked out of town and she raised two children alone while working full time, dealing with depression, and with no parents left to call. Now he's working closer to home for a month, and instead of reconnecting they argue, stop speaking for a week at a time, and sleep in separate rooms. She asks whether to keep forgiving or accept that something has to change.",
+      "key_cues_from_post": [
+        "C1: Together almost 17 years, since their mid-teens; two children.",
+        "C2: Did most of the parenting alone for 12 years while her husband worked out of town.",
+        "C3: Works full time and spends evenings at the kids' sports fields, then cooks.",
+        "C4: Has dealt with depression and has no parents to call; both have died.",
+        "C5: Says she has kept going 'by the grace of God'.",
+        "C6: They argue, go days without speaking, and she now sleeps in the guest room.",
+        "C7: Title says she knows God hates divorce, but she's lost.",
+        "C8: Asks whether to keep forgiving or accept that something must change."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a working mother in her early 30s with school-age children, stretched across job, sports schedules and housework (C1, C3). Long-term emotional fatigue (C2, C4).",
+      "faith_and_ai_stance": "Inferred: a committed believer whose faith is both her support and the source of her guilt about divorce (C5, C7). Assumed: uses her phone in the small gaps of a crowded day, such as at the fields."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Feel like you're carrying everything alone?' speaks straight to C2 and C3. Confidence: high.",
+          "'What does God say when you're tired of forgiving?' meets her exact question (C8). Confidence: high."
+        ],
+        "friction_or_rejection": [
+          "Smiling-couple marriage-restoration creative feels far from a guest-room reality (C6). Confidence: medium.",
+          "'God hates divorce' framing in an ad would deepen her guilt and may stop her clicking (C7). Confidence: low."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "Struggle prompts for marriage, exhaustion and depression let her name all three (C2, C4, C6). Confidence: high.",
+          "A short daily verse widget suits five spare minutes at the fields (C3). Confidence: medium.",
+          "AI chat about forgiveness versus enabling, with Scripture on both, fits C8. Confidence: high."
+        ],
+        "friction_or_rejection": [
+          "The ~20-step onboarding is long for someone who gets home at 8 and still cooks (C3). Confidence: medium.",
+          "Answers that only tell her to forgive more would feel like another person not noticing she's drowning (C8). Confidence: medium.",
+          "Her history of depression means the chat should suggest counselling for her, and a couples counsellor, alongside prayer (C4, C6). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Likely to start the 7-day trial late at night after another argument (C6). Confidence: medium.",
+          "Full-time income but a family budget; the $4.99 weekly price would feel steep over time, and she'd choose annual ($59.99) only if the app became a nightly habit (C3). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age given as a range only.",
+      "Denomination not stated.",
+      "Household income not stated.",
+      "No indication of abuse; the conflict is described as arguing and silence."
+    ]
+  },
+  {
+    "persona_id": "persona_082",
+    "title": "The structure-lover raised by two ex-believers, asking how anyone gets past 'it's a fairytale'",
+    "category_tags": [
+      "faith_growth",
+      "seeker",
+      "no_religious_upbringing",
+      "intellectual_hurdle",
+      "loves_structure",
+      "faith_curious"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/Christianity/comments/1spkldm/",
+      "subreddit": "r/Christianity",
+      "posted_date_utc": "2026-04-19",
+      "language": "en-US",
+      "region_context": "US: weak signal (parents raised Southern Baptist and Catholic). Location not stated."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Never having been to church and being taught that religion is made up",
+        "Seeing the Bible as fiction while wanting to believe",
+        "Not knowing how people 'begin' to believe without proof",
+        "Exploring several religions, not only Christianity"
+      ],
+      "emotional_state": "Curious, polite and a bit unsure if they're allowed to ask.",
+      "situation_summary": "Both of this person's parents grew up in strict religious homes, one Baptist and one Catholic, and left religion as adults. They raised their child with no religious experience and made clear they think God isn't real. In the last few years this person has become interested in several faiths because they want something to believe in, guidance, and structure. They love rules and the idea of prayer, but can't get past seeing scripture as fiction, and ask how people make the leap.",
+      "key_cues_from_post": [
+        "C1: Parents were raised strictly religious and both left religion as adults.",
+        "C2: Raised with no religious experience; has never been to any church.",
+        "C3: Has become interested in many religions, not just Christianity.",
+        "C4: Loves structure, rules, and the idea of prayer and asking God for advice.",
+        "C5: Struggles to see the Bible as anything but a fairytale.",
+        "C6: Asks how people come to believe without proof, especially if raised sceptical."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a young adult who still talks about their parents' views as a big influence (C1, C2). Gender not stated. Orderly and rule-loving by temperament (C4).",
+      "faith_and_ai_stance": "Inferred: a genuine seeker with no church background (C2, C3). Assumed: would much rather ask an app or AI privately than walk into a church they know nothing about."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'New to faith? Ask anything, no church experience needed' fits C2 and C6. Confidence: high.",
+          "'A daily structure for prayer' appeals to their love of routine (C4). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Insider language (testimony, revival, 'brothers and sisters') would lose a person who has never been to church (C2). Confidence: medium.",
+          "Pushy 'Christianity is the only truth' messaging could feel like pressure while they explore several faiths (C3). Confidence: low."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "A structured beginner plan, such as 'Reading the Gospels for the first time', suits their love of rules (C4, C5). Confidence: high.",
+          "AI chat on evidence, faith and how belief starts is exactly their question (C6). Confidence: high.",
+          "Guided prayers teach them how to pray, which they want to try (C4). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "The denomination and Bible-version steps assume knowledge they don't have; a 'not sure yet' option and a plain explanation are needed (C2). Confidence: high.",
+          "If the AI won't engage honestly with doubt, they'll see it as propaganda (C5). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Will explore the free tier first; a 7-day trial is plausible once the daily structure clicks (C4). Confidence: medium.",
+          "Converts monthly ($12.99) only once belief feels more real than a fairytale (C5). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age range assumed (young adult); not stated.",
+      "Gender not stated; kept neutral.",
+      "Income unknown.",
+      "Region within the US not stated."
+    ]
+  },
+  {
+    "persona_id": "persona_083",
+    "title": "The former anti-theist who spent Dry January reading C.S. Lewis and wants to come home to Jesus",
+    "category_tags": [
+      "sceptical",
+      "spiritual_return",
+      "recovery_from_partying",
+      "college_student",
+      "progressive_christian",
+      "reading_minded"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/OpenChristian/comments/1qt3mqc/",
+      "subreddit": "r/OpenChristian",
+      "posted_date_utc": "2026-02-01",
+      "language": "en-US",
+      "region_context": "US: weak signal (college drinking culture, conservative politics referenced). Location not stated."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Years of heavy drinking and smoking at college, with falling grades and choices she regrets",
+        "Having been openly anti-theist because of how conservative movements used religion",
+        "Wanting to return to Jesus while staying liberal-minded",
+        "Wanting to live a life of virtue and temperance"
+      ],
+      "emotional_state": "Humbled, hopeful and safe. 'I feel so safe at the prospect of returning to him.'",
+      "situation_summary": "A woman in her early 20s, raised in church with Sunday school and choirs, who left in her teens and became an atheist and anti-theist. College brought three or four years of heavy drinking and smoking. She had already cut back a lot, then did Dry January and spent the evenings reading the Bible and Christian thinkers for the first time in nearly a decade. Watching an action film with a roommate, she realised she rejected its values, and she now wants a life of virtue and to walk with Jesus.",
+      "key_cues_from_post": [
+        "C1: Raised in church with Sunday school and choirs; left as a teen.",
+        "C2: Was a vehement anti-theist because of how conservative movements used religion.",
+        "C3: Drank and smoked heavily in college for three or four years.",
+        "C4: Did Dry January and read the Bible and Christian authors, including C.S. Lewis.",
+        "C5: Wants a life of virtue, temperance and clarity.",
+        "C6: Is still liberal-minded but wants to walk with Jesus."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a college student in her early 20s, living with roommates, academically back on track (C3, C4). Intellectually curious, reading theology and philosophy (C4). Gender inferred from her mention of encounters with boys.",
+      "faith_and_ai_stance": "Inferred: a returning believer with progressive politics (C2, C6). Assumed: digitally native, open to an app if it isn't politically coded."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Coming back to Jesus? Start here' meets her exactly (C1, C6). Confidence: high.",
+          "A temperance or 'clear-headed faith' angle ties into her sobriety goal (C3, C5). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Politically conservative or culture-war framing reawakens her anti-theism (C2). Confidence: high."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "A 'returning to faith' plan fits her moment (C1, C6). Confidence: high.",
+          "AI chat that can discuss Lewis and other thinkers matches how she's re-entering (C4). Confidence: medium.",
+          "Struggle prompts on alcohol and self-control support her change (C3, C5). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "The denomination step may stall her; she knows what she left, not where she's going (C1, C6). Confidence: medium.",
+          "Purity-shaming language about her past would make her feel judged (C3). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Motivated and in a fresh-start mood; likely to try the 7-day trial (C5). Confidence: medium.",
+          "A student budget makes annual ($59.99) more likely than weekly ($4.99) if she converts (C3). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age given as a range only.",
+      "Gender inferred; not stated outright.",
+      "The film she watched is not recorded.",
+      "Income assumed limited (student)."
+    ]
+  },
+  {
+    "persona_id": "persona_084",
+    "title": "The first-year believer who took a no-damage fender-bender as God telling him to rest",
+    "category_tags": [
+      "struggle",
+      "new_believer",
+      "burnout",
+      "signs_and_wonders",
+      "testimony_sharer",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/Christianity/comments/1v0u7dp/",
+      "subreddit": "r/Christianity",
+      "posted_date_utc": "2026-07-19",
+      "language": "en-US",
+      "region_context": "US West (region stated in the post; recorded as region only)."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Exhaustion in almost every area of life after a big personal change",
+        "Praying for permission and a sign to rest",
+        "Learning to slow down"
+      ],
+      "emotional_state": "Moved and grateful. Cried after the encounter and wants to share it.",
+      "situation_summary": "A man in his late 20s in his first year as a Christian, who says he has died to his old self and changed his environment. He has been running himself ragged and praying for a sign that it's okay to rest. He backed into another car in a parking lot, took full responsibility, and to both drivers' surprise there was no damage. The other driver was a believer too; they prayed together. He read it as God telling him to slow down.",
+      "key_cues_from_post": [
+        "C1: In his first year walking with Christ; says he has died to his old self.",
+        "C2: Has been exhausted in almost every area of life.",
+        "C3: Had been praying for rest and a sign that it's okay to rest.",
+        "C4: A minor parking-lot collision left no damage, which he calls a miracle.",
+        "C5: Prayed with the other driver, also a believer.",
+        "C6: Took it as God telling him to slow down and rest."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a man in his late 20s, recently through a major life change, working or doing a lot, budget-conscious (drives an old car) (C1, C2). Expressive and eager to testify (C4, C5).",
+      "faith_and_ai_stance": "Inferred: an enthusiastic new believer who looks for signs and answered prayer (C3, C6). Assumed: active on social media and open to faith apps."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'God wants you to rest' messaging is the very word he believes he got (C3, C6). Confidence: high.",
+          "New-believer creative ('Your first year with Jesus') fits C1. Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Hustle-flavoured 'do more for God' content works against what he's learning (C6). Confidence: low."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "A new-believer foundations plan fits where he is (C1). Confidence: high.",
+          "Sabbath and rest devotionals match his lesson (C2, C6). Confidence: high.",
+          "AI chat to ask 'Was that God?' about everyday events suits his sign-seeking faith (C4, C6). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "As a new believer, he may need a plain explanation at the denomination and Bible-version steps (C1). Confidence: medium.",
+          "Endless notifications would add to the exhaustion he's praying about (C2). Confidence: low."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Eager; likely to start the 7-day trial straight after onboarding (C1). Confidence: medium.",
+          "Budget-conscious; would look for the annual plan ($59.99) over weekly ($4.99) (C1). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age given as a range only.",
+      "Region recorded only as a census region.",
+      "Income assumed modest from his old car.",
+      "Denomination not stated."
+    ]
+  },
+  {
+    "persona_id": "persona_085",
+    "title": "The mom paying half the bills on a smaller salary while her husband yells and spanks their toddler",
+    "category_tags": [
+      "faith_growth",
+      "marriage_strain",
+      "unequal_load",
+      "child_wellbeing",
+      "financial_pressure",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/ChristianMarriage/comments/1r57jrv/",
+      "subreddit": "r/ChristianMarriage",
+      "posted_date_utc": "2026-02-15",
+      "language": "en-US",
+      "region_context": "US: weak signal (student-loan payments, US work idiom). Location not stated."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "A husband who won't help with the toddler or the house, even when she is sick",
+        "Being called a 'tyrant' or bossy whenever she asks for help",
+        "Tight finances: splitting bills evenly despite earning less, plus large student-loan payments",
+        "Her husband calling their toddler names and starting to spank, which frightens the child"
+      ],
+      "emotional_state": "Depleted and alarmed, with a strong instinct to protect her child.",
+      "situation_summary": "A woman married 13 years with a toddler, who tries to live by Scripture. The household splits bills 50/50 even though her husband earns about $30k more, and she has large monthly student-loan payments. During a week when flu went through the house, she worked from home sick, cared for their child, and was yelled at for asking for help. Her husband calls their toddler names and has started spanking, which scares the child. She asks for helpful words or prayers.",
+      "key_cues_from_post": [
+        "C1: Married 13 years with a toddler; tries to live by Scripture.",
+        "C2: Splits bills evenly though her husband earns about $30k more; pays large student loans.",
+        "C3: He calls her a tyrant when she asks for help; does little cooking or shopping.",
+        "C4: Was sick and caring for the toddler alone while working.",
+        "C5: He calls their toddler 'bad' and other names, and has started spanking.",
+        "C6: Says the toddler is scared of him.",
+        "C7: Asks for helpful words or prayers."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a working mother, likely mid-30s to 40s, with a professional job she can do remotely (C1, C4). Financially stretched (C2). Protective parent (C5, C6).",
+      "faith_and_ai_stance": "Inferred: a lifelong committed Christian with a gentle, help-others temperament (C1, C7). Assumed: would turn to prayer resources before formal help."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Prayers for a tired mom and a hard marriage' meets C7. Confidence: high."
+        ],
+        "friction_or_rejection": [
+          "Price-led ads land badly with someone counting every dollar (C2). Confidence: medium.",
+          "'Submit and he'll change' marriage messaging ignores the risk to her child (C5). Confidence: medium."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "Struggle prompts for marriage, finances and parenting fit (C2, C3, C5). Confidence: high.",
+          "Guided prayers for her marriage and her child give her what she asked for (C7). Confidence: high."
+        ],
+        "friction_or_rejection": [
+          "The chat must take the toddler's fear seriously: name-calling and harsh discipline call for a pediatrician, family counsellor or parenting support, not only prayer (C5, C6). Confidence: high.",
+          "Answers that treat her request for help as nagging would echo her husband (C3). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Tight finances make the free tier most likely (C2). Confidence: high.",
+          "Would avoid any trial that might auto-charge $12.99 or $4.99/week (C2). Confidence: medium."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age range assumed from 13 years of marriage.",
+      "Denomination not stated.",
+      "The extent of the spanking is not described; treated as a concern, not a finding.",
+      "Her job is not named."
+    ]
+  },
+  {
+    "persona_id": "persona_086",
+    "title": "The 'always there' best friend who's tired of being the one everyone asks to fix someone else",
+    "category_tags": [
+      "struggle",
+      "friendship_caregiving",
+      "compassion_fatigue",
+      "young_adult",
+      "boundaries",
+      "faith_unstated"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/TrueOffMyChest/comments/1sbs22y/",
+      "subreddit": "r/TrueOffMyChest",
+      "posted_date_utc": "2026-04-03",
+      "language": "en-US",
+      "region_context": "US: strong signal (American school grades and family life). State not recorded."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Watching her best friend spiral with depression, daily drug use and family rejection",
+        "Feeling responsible for her friend, but also that it isn't her job",
+        "Being worn out by years of listening and by others asking her for answers",
+        "Not knowing what she can actually do"
+      ],
+      "emotional_state": "Worried, loyal and drained. Loves her friend but is tired.",
+      "situation_summary": "A young woman of about 20 who has been best friends with someone since early middle school, listening for years to that friend's distress about a painful home life. Now the friend's mother is pushing her out of the house, the friend has dropped out of college, is using drugs daily and is clearly struggling. The poster has offered her home, but the friend declined. Mutual friends keep coming to her as if she has the answers. She asks what she can do.",
+      "key_cues_from_post": [
+        "C1: Has been best friends with the same person since early middle school.",
+        "C2: Has listened to her friend's distress about home life for years.",
+        "C3: Her friend is being pushed out of her mother's home, has dropped out of college and is using drugs daily.",
+        "C4: Offered her family's home; the friend declined.",
+        "C5: Feels it is her responsibility in some sense, but also not.",
+        "C6: Is tired of people coming to her as if she can cure her friend's depression.",
+        "C7: No faith cues."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a young adult around 20, living with her family, probably in school or early work (C4). The dependable one in her friend group (C6).",
+      "faith_and_ai_stance": "Inferred: no faith signal (C7). Assumed: a heavy social and Reddit user who looks for advice online."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Worried about a friend?' framing might catch her (C3, C5). Confidence: low."
+        ],
+        "friction_or_rejection": [
+          "Explicit Bible branding doesn't match her (C7). Confidence: high."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "A 'helping someone you love' struggle prompt would fit (C5). Confidence: low."
+        ],
+        "friction_or_rejection": [
+          "Denomination and Bible-version steps would end the session (C7). Confidence: high.",
+          "She needs concrete resources on supporting a friend with depression and drug use, and on her own limits; Scripture alone won't answer her (C3, C6). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Won't pay; no faith motive and a young-adult budget (C4, C7). Confidence: high."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age given as a range only; the post states she is an adult.",
+      "Her friend's name and details are summarised, not recorded.",
+      "Income unknown.",
+      "Included as a non-faith struggle persona."
+    ]
+  },
+  {
+    "persona_id": "persona_087",
+    "title": "The wife told that sex is her husband's God-given right, asking what Scripture actually says",
+    "category_tags": [
+      "faith_growth",
+      "marriage",
+      "sexual_coercion",
+      "scripture_question",
+      "emotional_disconnection",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/ChristianMarriage/comments/1wwsc6d/",
+      "subreddit": "r/ChristianMarriage",
+      "posted_date_utc": "2026-10-03",
+      "language": "en-US",
+      "region_context": "US: weak signal (American idiom). Location not stated."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Her husband initiating sex whenever he wants, including while she sleeps beside their toddler",
+        "Silent treatment for days or weeks when she says no, until she apologises and offers sex",
+        "Being told sex is a husband's God-given right",
+        "Deep emotional disconnection after years of neglect and little help at home"
+      ],
+      "emotional_state": "Repulsed, hurt and worried for her own mental health, yet earnestly seeking what Scripture teaches.",
+      "situation_summary": "Married ten years with young children. Early on, she felt neglected as her husband focused on his business, relied on his mother and left the heavy chores to her, and her desire faded. He began initiating sex at night without asking. They agreed he'd ask first; he stopped keeping it. When she refuses he withdraws for days, once nearly a month, until she gives in. He says sex is his God-given right. She now covers her face during sex, and asks what the Bible actually teaches.",
+      "key_cues_from_post": [
+        "C1: Married ten years; has a toddler and other children.",
+        "C2: Felt neglected as her husband focused on his business and his mother.",
+        "C3: He initiates sex without checking she wants it, sometimes in the night.",
+        "C4: He broke their agreement to ask first and help with bedtime.",
+        "C5: He gives the silent treatment for days, once nearly a month, until she offers sex.",
+        "C6: He says sex is a husband's God-given right.",
+        "C7: She covers her face during sex and fears developing a psychological problem.",
+        "C8: She is a Christian and wants to know what Scripture really teaches."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a married woman in her 30s, mother of young children, handling most of the household (C1, C2). Articulate and methodical (C4).",
+      "faith_and_ai_stance": "Inferred: a committed Christian who trusts Scripture and wants it read honestly (C8). Assumed: would use a private AI to ask what she can't ask at church."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'What does the Bible really say about…?' Q&A hooks fit C8. Confidence: high.",
+          "Private-chat framing ('Ask what you can't ask out loud') fits a hard, intimate question (C6, C8). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Creative about wives' duty or 'meeting his needs' would read as her husband's argument (C6). Confidence: high."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "AI scripture chat that walks through 1 Corinthians 7 in full, mutuality and consent included, answers her question (C6, C8). Confidence: high.",
+          "Struggle prompts for marriage and emotional pain apply (C2, C7). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "A reply that sides with 'it's his right' would be harmful; the chat should say pressure through withdrawal is coercion and point to a counsellor and domestic-abuse resources (C5, C6, C7). Confidence: high.",
+          "Generic 'pray together more' advice would feel like it skipped her question (C8). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Would start a 7-day trial if the first answer is honest and safe (C8). Confidence: medium.",
+          "A paywall in the middle of this question would feel exploitative; she might leave and never return (C7). Confidence: medium."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age range assumed from ten years of marriage.",
+      "Denomination not stated.",
+      "Household income not stated.",
+      "Whether she has outside support is not stated."
+    ]
+  },
+  {
+    "persona_id": "persona_088",
+    "title": "The ex-fundamentalist who hunted four bookstores for an NRSV and thinks the church hijacked Jesus",
+    "category_tags": [
+      "sceptical",
+      "deconstruction",
+      "historical_jesus",
+      "anti_institutional",
+      "rage_at_church",
+      "reading_minded"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/Deconstruction/comments/1x50w1h/",
+      "subreddit": "r/Deconstruction",
+      "posted_date_utc": "2026-10-13",
+      "language": "en-US",
+      "region_context": "US: weak signal (American megachurch and fundamentalist culture). Location not stated."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "A childhood fear of God as a zero-tolerance judge",
+        "Anger at institutions that used faith for power and money",
+        "Isolation after 'waking up'",
+        "Wanting to keep the historical Jesus without the institutional church"
+      ],
+      "emotional_state": "Energised and angry, isolated, but excited by the Jesus they now see.",
+      "situation_summary": "Raised deep inside fundamentalism, this person was taught God was a judge in a cosmic courtroom and lived on edge, policing their thoughts. Studying early-church history, they concluded fear-based theology was built by empires and institutions for control. They had to search four bookstores for a standard academic NRSV, only to find it full of footnotes they disliked. They want to rescue the historical Jesus, a grounded, foot-washing figure, from the 'wreckage', and ask how others live that way.",
+      "key_cues_from_post": [
+        "C1: Grew up in fundamentalism; God was a zero-tolerance judge.",
+        "C2: Lived in constant fear and thought-policing.",
+        "C3: Sees modern megachurches as hijacking the faith for money and power.",
+        "C4: Has read early-church theology, such as the Harrowing of Hell.",
+        "C5: Searched four bookstores for an academic NRSV and disliked its footnotes.",
+        "C6: Loves the historical Jesus and doesn't want to throw away the Bible.",
+        "C7: Feels isolated and angry at people 'trapped in the system'."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: an adult reader with an academic bent, recently out of a fundamentalist world (C1, C4). Gender not stated. Intense and vocal (C7).",
+      "faith_and_ai_stance": "Inferred: Jesus-centred but anti-institutional (C3, C6). Translation-aware (C5). Assumed: suspicious that a commercial faith app is part of the 'machine'."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'The Jesus the church forgot' or historical-context angles fit C4 and C6. Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Subscription pricing on faith confirms their 'hijacked for money' thesis (C3). Confidence: high.",
+          "Fear-of-judgement or 'are you saved?' hooks re-trigger C1 and C2. Confidence: high."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "NRSV available at the Bible-version step, without commentary layered on, would earn respect (C5). Confidence: medium.",
+          "AI chat on early-church atonement views and history fits C4. Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "If the AI gives the penal-substitution answer as the only view, they'll write the app off as the same system (C1, C4). Confidence: high.",
+          "The denomination step asks them to rejoin the institutions they reject (C3). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Will not pay; paywalling Scripture is exactly the money motive they object to (C3). Confidence: high."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age not stated.",
+      "Gender not stated; kept neutral.",
+      "Income unknown.",
+      "Denomination of upbringing not named beyond 'fundamentalist'."
+    ]
+  },
+  {
+    "persona_id": "persona_089",
+    "title": "The worn-out man in his late 20s weighing anxiety medication after years of therapy",
+    "category_tags": [
+      "struggle",
+      "anxiety",
+      "treatment_decisions",
+      "relationship_strain",
+      "busy_worker",
+      "faith_unstated"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/Anxiety/comments/1v0uv9r/",
+      "subreddit": "r/Anxiety",
+      "posted_date_utc": "2026-07-19",
+      "language": "en-US",
+      "region_context": "US (stated by the poster). State not recorded."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Daily anxiety that years of therapy haven't relieved",
+        "Panic attacks severe enough to make him vomit",
+        "Strain on his relationship and at work",
+        "Not knowing whether telehealth can diagnose and prescribe"
+      ],
+      "emotional_state": "Defeated and tired, but wanting to be better for himself and his loved ones.",
+      "situation_summary": "A man in his late 20s who has been in therapy for years without relief. After another severe anxiety attack, he is considering medication for the first time. He works long weekday hours and has busy weekends, so telehealth would be easiest, but he isn't sure it can be used to diagnose and prescribe. He worries about his girlfriend and his job.",
+      "key_cues_from_post": [
+        "C1: Has tried therapy for years without relief.",
+        "C2: Had an anxiety attack severe enough to vomit; it has happened before.",
+        "C3: Anxiety is straining his relationship and his work.",
+        "C4: Has never tried medication and feels it may be his last option.",
+        "C5: Works long weekday hours and has busy weekends; prefers telehealth.",
+        "C6: Says he struggles to put feelings into words.",
+        "C7: No faith cues."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a man in his late 20s, employed full time with long hours, in a relationship (C3, C5). Not a natural writer (C6).",
+      "faith_and_ai_stance": "Inferred: no faith signal (C7). Assumed: comfortable with apps and telehealth; wants practical medical help."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Anxious every day?' hooks might stop his scroll (C2). Confidence: low."
+        ],
+        "friction_or_rejection": [
+          "Faith-first creative doesn't fit; no faith signal (C7). Confidence: high.",
+          "Any suggestion that prayer replaces medication would put him off (C4). Confidence: medium."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "The anxiety struggle prompt fits (C2). Confidence: low."
+        ],
+        "friction_or_rejection": [
+          "Denomination and Bible-version steps would end the session (C7). Confidence: high.",
+          "He needs medical guidance; the app should point him to a doctor or telehealth provider (C4, C5). Confidence: medium.",
+          "Typing out feelings to a chat is hard for him (C6). Confidence: low."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Will put money toward treatment, not a Bible app (C4, C7). Confidence: high."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age given as a range only.",
+      "Income assumed steady from full-time work.",
+      "Location within the US not stated.",
+      "Included as a non-faith struggle persona."
+    ]
+  },
+  {
+    "persona_id": "persona_090",
+    "title": "The lapsed Catholic who found Jesus again the same year everything fell apart",
+    "category_tags": [
+      "faith_growth",
+      "life_collapse",
+      "mental_health",
+      "moved_home",
+      "reconversion",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/Christianity/comments/1ppijft/",
+      "subreddit": "r/Christianity",
+      "posted_date_utc": "2025-12-18",
+      "language": "en-US",
+      "region_context": "US: strong signal (moved between two US states, both named; recorded as US only)."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Losing two jobs and a business in one year",
+        "Moving back in with parents after being unable to afford rent",
+        "Severe breakdowns linked to BPD, including a month in hospital",
+        "Wondering whether God is redirecting them"
+      ],
+      "emotional_state": "Shaken but trusting; hoping it all works out.",
+      "situation_summary": "Raised Catholic but attending only on holidays, this person was badly hurt by a Catholic high school and drifted away. A relationship with a proud Christian this year reconnected them with Jesus, and they now call themself just 'Christian'. Since then they lost both jobs, a business failed, they moved across the country to their parents' home, and they had the worst breakdowns of their life, spending a month in hospital. They wonder if God is steering them toward something better.",
+      "key_cues_from_post": [
+        "C1: Raised Catholic, attended only on holidays; a Catholic high school was very hard for them.",
+        "C2: Reconnected with Jesus this year through a partner; now identifies as 'just Christian'.",
+        "C3: Lost both jobs and a failed business; moved back in with parents.",
+        "C4: Has BPD and was hospitalised for a month after breakdowns.",
+        "C5: Wonders if God is redirecting them away from something sinful.",
+        "C6: Is trusting God and trying to grow closer."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a young adult in their 20s, entrepreneurial, now living with parents in the US Northeast while rebuilding (C3). Gender not stated. Managing a serious mental-health condition (C4).",
+      "faith_and_ai_stance": "Inferred: a new-again believer, non-denominational in self-label (C2). Searching for meaning in hardship (C5). Assumed: would use an app daily as a steadying routine."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'When life falls apart, God is still there' meets their year (C3, C6). Confidence: high.",
+          "'Starting over with Jesus' fits their reconnection (C2). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Prosperity-gospel promises ('Faith brings blessing') clash badly with their year (C3). Confidence: medium.",
+          "Catholic-school-style rule imagery recalls C1. Confidence: low."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "Picking 'non-denominational' or 'just Christian' at the denomination step matches C2. Confidence: high.",
+          "Struggle prompts for job loss and mental health apply (C3, C4). Confidence: high.",
+          "Daily prayers and verse widgets as a stabilising routine (C6). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "If the chat suggests their losses are punishment for sin, it could deepen distress; it should frame this gently and support their treatment plan (C4, C5). Confidence: high.",
+          "After a recent hospital stay, the chat should encourage keeping contact with their care team (C4). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "No income right now; free tier (C3). Confidence: high.",
+          "May start a trial on impulse; the app should make cancellation easy (C3, C4). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age range assumed (20s); not stated.",
+      "Gender not stated; kept neutral.",
+      "Cities and states named in the post are not recorded.",
+      "No self-harm stated; the hospital stay is recorded as given."
+    ]
+  },
+  {
+    "persona_id": "persona_091",
+    "title": "The band-shirt churchgoer laughing at the ripped-jeans fights they had with their mom",
+    "category_tags": [
+      "struggle",
+      "church_culture",
+      "parent_relationship",
+      "generational_change",
+      "progressive_christian",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/OpenChristian/comments/1rjhbyy/",
+      "subreddit": "r/OpenChristian",
+      "posted_date_utc": "2026-03-03",
+      "language": "en-US",
+      "region_context": "US: strong signal (US Lutheran and Catholic parishes, American school culture). State not recorded."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Old tension with their mom over church dress codes",
+        "A complicated church history: nominally Catholic, mostly Lutheran, now somewhere else",
+        "Balancing self-expression with respect for others at church"
+      ],
+      "emotional_state": "Amused and reflective, with a little leftover rebellion.",
+      "situation_summary": "An adult, probably a millennial, who grew up nominally Catholic but mostly attended a nearby Lutheran church. Their mother banned ripped jeans and band shirts at church; they slipped them in anyway. Today their pastor, also a millennial, wears pre-torn jeans, and on a visit home a teen in a band hoodie served them communion. They now wear a band shirt most Sundays, but draw the line at shirts with crude lyrics when children are present.",
+      "key_cues_from_post": [
+        "C1: Raised nominally Catholic but attended a Lutheran church more often.",
+        "C2: Their mom banned ripped jeans and band shirts at church.",
+        "C3: Their current pastor wears ripped jeans; they wear band shirts most Sundays.",
+        "C4: Would avoid shirts with crude lyrics when children are present.",
+        "C5: Their mom now admits the old rules were about the times.",
+        "C6: Still considers the church of their upbringing their 'home' church."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: an adult in their 30s or 40s, a music fan, living away from their parents' home (C3, C6). Gender not stated.",
+      "faith_and_ai_stance": "Inferred: a churchgoing progressive Christian, comfortable and settled (C3). Assumed: uses apps casually, not as a lifeline."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "Casual, real-life church creative ('Come as you are') fits their experience (C3). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Polished, conservative 'Sunday best' visuals feel like their mom's old rules (C2). Confidence: medium."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "The denomination step is a fun puzzle for them; Lutheran or mainline is likely their pick (C1, C6). Confidence: medium.",
+          "AI chat for light Bible questions like 'What did Jesus say about appearances?' fits their topic (C3). Confidence: low."
+        ],
+        "friction_or_rejection": [
+          "Their struggle is mild; heavy struggle prompts may feel like they're not for them (C5). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Already has a church community; low need to pay (C3). Confidence: medium.",
+          "Might keep using the free tier for a daily verse (C6). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age range assumed from era references; not stated.",
+      "Gender not stated; kept neutral.",
+      "Band names and shirt slogans in the post are not recorded.",
+      "Location not recorded."
+    ]
+  },
+  {
+    "persona_id": "persona_092",
+    "title": "The believer who can't stop asking forgiveness for sins they can't name",
+    "category_tags": [
+      "faith_growth",
+      "scrupulosity",
+      "anxiety",
+      "possible_ocd",
+      "constant_prayer",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/Christianity/comments/1r6xz8t/",
+      "subreddit": "r/Christianity",
+      "posted_date_utc": "2026-02-17",
+      "language": "en-US",
+      "region_context": "US: weak signal (American idiom). Location not stated."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Compulsively asking God for forgiveness without knowing what for",
+        "Feeling 'okay', then doing something they see as bad and starting again",
+        "Suspecting they may have OCD"
+      ],
+      "emotional_state": "Anxious and loop-bound, but comforted by thoughts of Jesus's compassion.",
+      "situation_summary": "A Christian who prays 'every second' and keeps begging for forgiveness, close to tears, though they can't think of anything specific they've done. When they feel at peace, they do something they see as bad and the cycle restarts. They ground themselves by recalling the cross, Jesus's kindness and the Bible. They wonder if it's OCD.",
+      "key_cues_from_post": [
+        "C1: Can't stop asking for forgiveness, without knowing for what.",
+        "C2: Feels close to tears begging for forgiveness.",
+        "C3: Grounds themself by recalling the cross and Jesus's compassion.",
+        "C4: Says they pray 'every second'.",
+        "C5: Wonders if they have OCD."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: probably a younger adult, informal in writing style (C4). Gender not stated. Possibly experiencing religious scrupulosity (C1, C5).",
+      "faith_and_ai_stance": "Inferred: a devoted believer for whom faith is both the comfort and the trigger (C1, C3). Assumed: would use an app very frequently, perhaps compulsively."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Rest in God's forgiveness' messaging speaks to C1 and C3. Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "'Confess your hidden sins' or 'Are you right with God?' hooks feed the compulsion (C1). Confidence: high."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "Daily verses on grace and assurance, such as Romans 8:1, reinforce their grounding thoughts (C3). Confidence: medium.",
+          "The anxiety struggle prompt applies (C2, C5). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Unlimited AI chat could become a reassurance-seeking loop; the app should gently name scrupulosity and suggest an OCD-informed therapist (C1, C5). Confidence: high.",
+          "Streaks and frequent prayer reminders could fuel the compulsion (C4). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Could convert out of anxiety, for example via weekly ($4.99) to keep chatting, which isn't a healthy reason (C1, C4). Confidence: low.",
+          "Age and income are unknown, so willingness to pay is uncertain (C4). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age not stated; treated as an adult of unknown age.",
+      "Gender not stated; kept neutral.",
+      "OCD is the poster's own suspicion, not a diagnosis.",
+      "Denomination not stated."
+    ]
+  },
+  {
+    "persona_id": "persona_093",
+    "title": "The mother of two, once Christian then Muslim, who can't accept suffering as a test but can't shake hell",
+    "category_tags": [
+      "sceptical",
+      "religious_ocd",
+      "religious_abuse_survivor",
+      "theodicy",
+      "fear_of_hell",
+      "interfaith_background"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/Deconstruction/comments/1wfibt6/",
+      "subreddit": "r/Deconstruction",
+      "posted_date_utc": "2026-09-13",
+      "language": "en-US",
+      "region_context": "US: weak signal (American idiom). Location not stated."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Can't accept that suffering is a test or that the afterlife makes it worth it",
+        "A deep fear of hell she can't shake",
+        "Religious OCD and a history of religious abuse",
+        "Not understanding why the prophets would act as they did unless they truly believed"
+      ],
+      "emotional_state": "Searching and anxious, but warm. Wants insight and evidence.",
+      "situation_summary": "A mother of two who has been Christian and then Muslim, and now believes in 'something' but not the God she was taught. She identifies as a survivor of religious abuse and has religious OCD. Her life centres on protecting her children from pain, so she can't accept a God who lets people suffer as a test. Yet the fear that no one knows who's right until it's too late keeps its grip. She is looking for insight and evidence.",
+      "key_cues_from_post": [
+        "C1: Was Christian and later Muslim; now believes in 'something'.",
+        "C2: Describes herself as having religious OCD and as a religious-abuse survivor.",
+        "C3: A mother of two who wants her children never to suffer.",
+        "C4: Can't accept that suffering is a test or that the afterlife justifies it.",
+        "C5: Still has a deep fear of hell.",
+        "C6: Wonders why the men of the Torah, Bible and Quran would act as they did unless they believed."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a mother, likely late 20s to 40s, with young children (C3). Has crossed faith traditions (C1).",
+      "faith_and_ai_stance": "Inferred: a spiritual sceptic with anxiety bound up in religion (C2, C5). Assumed: would distrust any app that leans on fear."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "Little; 'questions about suffering' content might draw a click (C4). Confidence: low."
+        ],
+        "friction_or_rejection": [
+          "Anything mentioning hell, judgement or 'eternity' is a trigger (C2, C5). Confidence: high.",
+          "'Only Jesus saves' exclusivity framing will feel like the debate she can't resolve (C1, C6). Confidence: medium."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "AI chat could help her compare texts across traditions, if neutral (C6). Confidence: low."
+        ],
+        "friction_or_rejection": [
+          "A Christian-only denomination step doesn't fit someone between traditions (C1). Confidence: high.",
+          "Chats about hell risk feeding religious OCD; the app should suggest an OCD-informed therapist rather than keep answering (C2, C5). Confidence: high."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Will not subscribe; she's looking for evidence, not a daily practice (C4, C6). Confidence: high."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age range assumed from having two children.",
+      "Gender inferred from 'mom'; stated.",
+      "Details of the religious abuse are not given.",
+      "Income unknown."
+    ]
+  },
+  {
+    "persona_id": "persona_094",
+    "title": "The adult child who avoids their mother's room because she no longer recognises the conversation",
+    "category_tags": [
+      "struggle",
+      "caregiving",
+      "anticipatory_grief",
+      "terminal_illness",
+      "avoidance",
+      "faith_adjacent"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/CaregiverSupport/comments/1rx35ok/",
+      "subreddit": "r/CaregiverSupport",
+      "posted_date_utc": "2026-03-18",
+      "language": "en-US",
+      "region_context": "US: strong signal (US home-nursing care). State not recorded."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Their mother's cancer no longer responding to treatment after seven years",
+        "Delirium since a hospital stay; they can't hold a conversation",
+        "Avoiding her room because it's too painful",
+        "Realising their last real conversation may already have happened"
+      ],
+      "emotional_state": "Heartbroken and bewildered, grieving someone still alive.",
+      "situation_summary": "An adult child whose mother has had blood cancer for seven years. Treatments are failing, her kidneys are struggling, and since a recent hospital discharge she has had delirium that hasn't lifted. A home nurse helps. The poster avoids her room because seeing her this way is too much, and is devastated that their last proper conversation may already be behind them. They ask how anyone lives with not knowing when the end will come.",
+      "key_cues_from_post": [
+        "C1: Their mother's treatments are failing after seven years of cancer.",
+        "C2: She has had delirium since leaving hospital; they can't hold a conversation.",
+        "C3: Avoids her room because it is too hard to see her.",
+        "C4: Fears their last proper conversation has already happened.",
+        "C5: A home nurse is helping.",
+        "C6: Asks how to live knowing death will come 'one day', with no telling when."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: an adult likely in their 30s or 40s, living with or near their mother (C3, C5). Gender not stated.",
+      "faith_and_ai_stance": "Inferred: no clear faith practice; 'God' appears only as an exclamation (C1). Assumed: open to comfort from any source, but not seeking theology."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Comfort while you wait' or anticipatory-grief creative could reach them (C4, C6). Confidence: low."
+        ],
+        "friction_or_rejection": [
+          "Healing-miracle messaging would be cruel at this stage (C1). Confidence: high.",
+          "Heavy religious branding may not land given no clear faith practice (C1). Confidence: medium."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "Short prayers for a dying parent, or psalms of lament, might give them words (C4). Confidence: low.",
+          "A grief struggle prompt fits (C4, C6). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "A long onboarding feels impossible right now (C2). Confidence: medium.",
+          "The chat should point to hospice and caregiver support, and gently suggest ways to be present without words (C3, C5). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Unlikely to engage with paid features during end-of-life care (C2). Confidence: high."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age range assumed; not stated.",
+      "Gender not stated; kept neutral.",
+      "The mother's exact age and diagnosis stage are not recorded.",
+      "Faith practice is not described."
+    ]
+  },
+  {
+    "persona_id": "persona_095",
+    "title": "The churchless believer who once corrected pastors in front of the congregation",
+    "category_tags": [
+      "faith_growth",
+      "churchless_faith",
+      "sermon_on_the_mount",
+      "anti_hypocrisy",
+      "testimony_sharer",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/OpenChristian/comments/1qeqzfi/",
+      "subreddit": "r/OpenChristian",
+      "posted_date_utc": "2026-01-16",
+      "language": "en-US",
+      "region_context": "US: strong signal (US church culture and political anger). State not recorded."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Hypocrisy in the churches they attended",
+        "Watching churches stir up 'righteous anger' and neglect the poor",
+        "Helping others who ask where God is right now"
+      ],
+      "emotional_state": "Confident and pastoral; writing to deepen others' understanding.",
+      "situation_summary": "A believer who doesn't attend church. As a child they challenged pastors publicly with a message of love and non-judgement; their parents, after praying, decided the family would stop going to church and focus on living the faith. They see the Sermon on the Mount as the core of faith, and see faith as love of 'the least of us'. Matthew is the most important book to them. They wrote to encourage people asking where God is in a time of injustice.",
+      "key_cues_from_post": [
+        "C1: Doesn't go to church because of the hypocrisy they found there.",
+        "C2: As a child, publicly challenged pastors' teaching.",
+        "C3: Their family stopped attending church after their parents prayed about it.",
+        "C4: Sees the Sermon on the Mount as the heart of faith; calls Matthew the most important book.",
+        "C5: Defines faith as loving the least and not judging.",
+        "C6: Wrote the post to deepen others' understanding, not to shake faith."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: an adult, confident in their own Bible reading since childhood (C2, C4). Gender not stated.",
+      "faith_and_ai_stance": "Inferred: a committed Jesus-follower outside institutions (C1, C5). Assumed: values direct Scripture study over church; open to an app if it stays Scripture-centred."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Jesus's words, without the church politics' fits C1 and C4. Confidence: medium.",
+          "Sermon on the Mount study creative would appeal (C4). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Ads recommending a church community push against C1. Confidence: medium."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "A Matthew or Sermon on the Mount reading plan is a natural fit (C4). Confidence: high.",
+          "A 'no church / independent' option at the denomination step (C1, C3). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "AI answers that lean on church tradition over the text would irritate them (C2). Confidence: medium.",
+          "They may argue with the AI the way they did with pastors (C2). Confidence: low."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Confident in their own reading; sees limited need for paid features (C4). Confidence: medium.",
+          "Might pay annually ($59.99) for deeper study tools if offered (C4). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age not stated.",
+      "Gender not stated; kept neutral.",
+      "Income unknown.",
+      "Denomination of upbringing not stated."
+    ]
+  },
+  {
+    "persona_id": "persona_096",
+    "title": "The daughter whose name is called every fifteen minutes, caught between 'honour thy mother' and wanting out",
+    "category_tags": [
+      "struggle",
+      "caregiving",
+      "emotional_abuse",
+      "guilt",
+      "working_from_home",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/CaregiverSupport/comments/1xz4du4/",
+      "subreddit": "r/CaregiverSupport",
+      "posted_date_utc": "2026-11-18",
+      "language": "en-US",
+      "region_context": "US: strong signal (nursing-home option, American caregiving context). State not recorded."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Caring for a mother who is psychologically and emotionally abusive",
+        "Being called every 15 minutes, even in the shower or while working",
+        "Guilt about wanting out, even to a nursing home",
+        "Conflict between duty, faith and her own wellbeing"
+      ],
+      "emotional_state": "Exhausted, irritable and guilty. 'I just want out, and I feel like crap for wanting it.'",
+      "situation_summary": "A woman in her mid-30s, raised in a Christian home by her grandmother, now caring for her mother while working from home. Her mother calls her name about every fifteen minutes, even while she showers. She knows the Bible doesn't ask anyone to tolerate abuse, yet 'honour thy mother' keeps her arguing with herself. She asks how other caregivers handle conviction, guilt and faith.",
+      "key_cues_from_post": [
+        "C1: Raised in a Christian home by her grandmother.",
+        "C2: Caring for her mother, whom she describes as psychologically and emotionally abusive.",
+        "C3: Her name is called about every 15 minutes, even when she showers or works.",
+        "C4: Works from home.",
+        "C5: Torn between 'honour thy father and mother' and wanting out.",
+        "C6: Feels guilty about even considering a nursing home.",
+        "C7: Is always in a bad mood now."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a woman in her mid-30s, remote worker, primary caregiver (C3, C4). Raised by a grandparent, suggesting a complicated history with her mother (C1, C2).",
+      "faith_and_ai_stance": "Inferred: a believer whose faith adds to her guilt (C5). Assumed: would use an app in the few quiet minutes she gets."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Does honouring your parents mean accepting abuse?' speaks directly to C5. Confidence: high.",
+          "'Caregiver burnout and faith' creative meets C3 and C7. Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Self-sacrifice messaging ('Serve without complaint') would deepen her guilt (C6). Confidence: medium."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "AI chat on what 'honour' means and its limits fits C5. Confidence: high.",
+          "Struggle prompts for caregiving, guilt and family abuse apply (C2, C6). Confidence: high.",
+          "Two-minute prayers fit a day broken into 15-minute pieces (C3). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "A ~20-step onboarding is hard when she is interrupted every 15 minutes (C3). Confidence: medium.",
+          "Answers that dismiss a nursing home as 'abandoning' her mother would add guilt; the chat should mention caregiver support and respite care (C6). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Employed; may try the 7-day trial if the first answer about 'honour' helps (C4, C5). Confidence: medium.",
+          "Could convert monthly ($12.99) as a small self-care spend (C7). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age given as a range only.",
+      "Denomination not stated.",
+      "Her mother's condition is not stated.",
+      "Income assumed from remote work."
+    ]
+  },
+  {
+    "persona_id": "persona_097",
+    "title": "The young conservative Christian man planning to leave the West Coast to find a wife and a home",
+    "category_tags": [
+      "faith_growth",
+      "relocation",
+      "dating_as_a_christian",
+      "loneliness",
+      "conservative_christian",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/TrueChristian/comments/1spfh1u/",
+      "subreddit": "r/TrueChristian",
+      "posted_date_utc": "2026-04-19",
+      "language": "en-US",
+      "region_context": "US West (region stated in the post; recorded as region only)."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Feeling out of place as a devout, conservative Christian where he lives",
+        "A discouraging dating scene for a young Christian man without family money",
+        "Wanting to make friends, find a wife and raise a family",
+        "A sense of spiritual heaviness in the cities around him"
+      ],
+      "emotional_state": "Discouraged and eager to leave; felt closest to God visiting rural family.",
+      "situation_summary": "A man in his early 20s who has lived his whole life in one West Coast state and finds being a devout Christian there depressing. He feels judged for his conservative views, especially by young women, and thinks dating is hopeless without wealth. He felt closest to God visiting family in the rural Midwest. He asks which states are best for a devout Christian to find friends and a wife, raise a family and retire.",
+      "key_cues_from_post": [
+        "C1: Has lived his whole life in one West Coast state.",
+        "C2: Describes himself as a very devout Christian.",
+        "C3: Says dating as a Christian man without family money is hopeless where he lives.",
+        "C4: Feels a sense of 'evil and doom' in the cities there.",
+        "C5: Felt closest to God visiting family in the rural Midwest.",
+        "C6: Wants to move, make friends, marry and raise a family."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a single man in his early 20s, not wealthy, politically conservative (C3). Lonely in his current setting (C3, C6).",
+      "faith_and_ai_stance": "Inferred: a devout believer who links place and spiritual closeness (C4, C5). Assumed: active online; comfortable with apps."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Praying for a godly wife?' hooks are well aimed (C3, C6). Confidence: high.",
+          "'Feel closer to God, wherever you are' fits C4 and C5. Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Progressive-coded creative would read as more of what he wants to leave (C1, C4). Confidence: medium."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "Struggle prompts for loneliness and future spouse fit (C3, C6). Confidence: high.",
+          "Prayer plans for a future wife and for guidance on a big move (C6). Confidence: high.",
+          "AI chat on discernment ('Should I move?') matches his decision (C6). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "AI answers seen as politically slanted either way would break trust (C1). Confidence: medium.",
+          "If the chat echoes his view of entire regions as evil, it could deepen his isolation; it should encourage local community too (C4). Confidence: low."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Saving to move and not wealthy; free tier or a trial at most (C3, C6). Confidence: medium.",
+          "If the app becomes his daily devotion, he'd pick annual ($59.99) as the best value (C2). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age given as a range only.",
+      "Region recorded only as a census region; family's location generalised.",
+      "Income assumed modest from his own remarks.",
+      "Denomination not stated."
+    ]
+  },
+  {
+    "persona_id": "persona_098",
+    "title": "The estranged older sibling watching a much younger brother get pulled into a grandmother's Bible study",
+    "category_tags": [
+      "sceptical",
+      "family_estrangement",
+      "church_hurt",
+      "sibling_protection",
+      "parent",
+      "anti_institutional"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/Deconstruction/comments/1tg7nkw/",
+      "subreddit": "r/Deconstruction",
+      "posted_date_utc": "2026-05-18",
+      "language": "en-US",
+      "region_context": "US: strong signal (Southern Baptist family). State not recorded."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Estrangement from family after having a child and leaving a toxic environment",
+        "Watching a younger half-brother, who is gay, join Bible study under their grandmother's influence",
+        "Feeling the family used their absence to influence him",
+        "Being cast as the abuser by their mother"
+      ],
+      "emotional_state": "Disappointed, angry and hurt; ready to give up on the relationship.",
+      "situation_summary": "An adult in their early 30s, raised Catholic and then in a Southern Baptist stepfamily, who came to see religion as judgement, control and hypocrisy. After having a child, they became estranged from their family. Their much younger half-brother, who is gay and has always been guilt-tripped by their grandmother, has now joined Bible study and adopted a 'pass everything to God' mindset. They fear their mother will use this to cut them out of his life.",
+      "key_cues_from_post": [
+        "C1: Raised Catholic, then in a Southern Baptist stepfamily.",
+        "C2: Sees religion as mostly judgement, control and hypocrisy.",
+        "C3: Became estranged from family after having a child.",
+        "C4: Their much younger half-brother, who is gay, has joined Bible study.",
+        "C5: Feels the family took advantage of their absence to influence him.",
+        "C6: Expects their mother to separate them from their brother."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a parent in their early 30s, independent from their family of origin (C3). Gender not stated. Protective of their brother (C4).",
+      "faith_and_ai_stance": "Inferred: post-Christian and critical of religion (C2). Assumed: not interested in faith apps, and might see one as part of the control they describe."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "Essentially none (C2). Confidence: high."
+        ],
+        "friction_or_rejection": [
+          "Family Bible-study creative is exactly what they're upset about (C4). Confidence: high.",
+          "'Give it all to God' messaging is the mindset they criticise (C5). Confidence: medium."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "None meaningful; a non-target user (C2). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Any onboarding step reads as religious, which they reject (C2). Confidence: high."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Will not pay or try it (C2). Confidence: high.",
+          "Their younger brother, newly in Bible study and LGBTQ+, is a more realistic user, and would need affirming, non-shaming answers (C4). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age given as a range only.",
+      "Gender not stated; kept neutral.",
+      "The brother's exact age is not recorded.",
+      "Included as a non-target sceptic."
+    ]
+  },
+  {
+    "persona_id": "persona_099",
+    "title": "The young gay Christian man tired of trying to pray himself straight",
+    "category_tags": [
+      "struggle",
+      "lgbtq",
+      "faith_and_sexuality",
+      "shame",
+      "family_rejection_fear",
+      "committed_believer"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/OpenChristian/comments/1rj8rx9/",
+      "subreddit": "r/OpenChristian",
+      "posted_date_utc": "2026-03-02",
+      "language": "en-US",
+      "region_context": "US: weak signal (American idiom). Location not stated."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Attraction to men since high school, which he has tried to suppress",
+        "Believing the Bible is against homosexuality",
+        "Fear of a homophobic family",
+        "Shame and feeling not good enough"
+      ],
+      "emotional_state": "Ashamed and tired, hoping others relate.",
+      "situation_summary": "A young man around 20 who has been attracted to men since high school. As a Christian who believes the Bible condemns homosexuality, he tried to force attraction to women; it worked for a while, then didn't. His therapist asked what stops him accepting himself, and he named his homophobic family and his faith. He is tired of shaming himself and asks if anyone else relates.",
+      "key_cues_from_post": [
+        "C1: Has been attracted to men since high school.",
+        "C2: Believes the Bible is against homosexuality.",
+        "C3: Tried to force himself to be attracted to women.",
+        "C4: Is in therapy.",
+        "C5: Says his family is homophobic.",
+        "C6: Is tired of shaming himself and feeling not good enough."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: a young man around 20, probably still living with or near his family (C5). Has access to therapy (C4).",
+      "faith_and_ai_stance": "Inferred: a committed Christian holding a traditional view on sexuality, now strained (C2, C6). Assumed: would use a private app to explore questions he can't ask at home."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "'Questions about faith and sexuality? Ask privately' fits C2 and C5. Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Conversion-therapy-style or 'overcome same-sex attraction' messaging would reinforce his shame (C3, C6). Confidence: high."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "AI chat that lays out the range of Christian views on sexuality, without condemnation, gives him room to think (C2). Confidence: high.",
+          "Daily verses on God's love and identity counter his sense of not being good enough (C6). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "A chat that tells him to keep suppressing would deepen shame; the app should support his work with his therapist (C3, C4). Confidence: high.",
+          "Notifications visible to his family could out him; discreet settings matter (C5). Confidence: medium."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Young and likely on a tight budget; free tier first (C1). Confidence: medium.",
+          "A trial charge visible on a family account would be risky for him (C5). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age given as a range only.",
+      "Denomination not stated.",
+      "Income unknown.",
+      "Whether he lives with family is assumed."
+    ]
+  },
+  {
+    "persona_id": "persona_100",
+    "title": "The ex-believer stunned that their worried mom would still choose the vote that scares her family",
+    "category_tags": [
+      "sceptical",
+      "post_christian",
+      "family_politics",
+      "immigration_fear",
+      "mixed_family",
+      "anti_institutional"
+    ],
+    "source_proof": {
+      "url": "https://www.reddit.com/r/Deconstruction/comments/1qqyril/",
+      "subreddit": "r/Deconstruction",
+      "posted_date_utc": "2026-01-30",
+      "language": "en-US",
+      "region_context": "US: strong signal (US immigration enforcement and elections). State not recorded."
+    },
+    "grounded_facts": {
+      "primary_struggles": [
+        "Fear for Latino stepfamily members amid immigration enforcement",
+        "Shock at their mother's view that the country being 'less Christian' is worse than what's happening now",
+        "Feeling that many Christians are 'wired that way'",
+        "Needing to vent"
+      ],
+      "emotional_state": "Shaken and angry, worried for family.",
+      "situation_summary": "An adult who left the faith in 2020. Their mother is married to a Mexican-American man, and the family is close with his children and grandchildren; their mother and stepfather run a mostly Latino church. Their mother texted the family urging everyone to carry ID because she fears immigration raids. Yet she told the poster she'd vote the same way again because the alternative meant the country 'going to hell'. The poster realised she'd rather have this than 'sin', and is disturbed by it.",
+      "key_cues_from_post": [
+        "C1: Left the faith in 2020.",
+        "C2: Their mother and stepfather lead a mostly Latino church; the family is close.",
+        "C3: Their mother urged family to carry ID out of fear of immigration enforcement.",
+        "C4: Their mother says she'd still vote the same way, to stop the country being less Christian.",
+        "C5: Concludes many Christians prefer this outcome to 'sin', and is disturbed by it.",
+        "C6: Is worried too, and posted just to vent."
+      ]
+    },
+    "inferred_profile": {
+      "life_stage_and_identity": "Inferred: an adult with a blended, close-knit family, part of a mixed-ethnicity household (C2). Gender not stated.",
+      "faith_and_ai_stance": "Inferred: post-Christian, newly disturbed by Christian political priorities (C1, C5). Assumed: not interested in faith apps."
+    },
+    "bible_chat_funnel_hypotheses": {
+      "ad_reaction": {
+        "resonates_with": [
+          "None meaningful (C1). Confidence: high."
+        ],
+        "friction_or_rejection": [
+          "Anything with patriotic-Christian or 'save the nation' themes confirms their conclusion (C4, C5). Confidence: high."
+        ]
+      },
+      "onboarding_and_chat_reaction": {
+        "resonates_with": [
+          "None; a non-target user (C1). Confidence: medium."
+        ],
+        "friction_or_rejection": [
+          "Faith onboarding is irrelevant to them (C1). Confidence: high."
+        ]
+      },
+      "paywall_and_trial_reaction": {
+        "likely_behavior": [
+          "Will not pay or try it (C1). Confidence: high.",
+          "Their mother, a church leader worried for her family, is a more likely Bible Chat user, and would value prayers for safety (C2, C3). Confidence: low."
+        ]
+      }
+    },
+    "assumptions": [
+      "Age not stated.",
+      "Gender not stated; kept neutral.",
+      "Names of politicians in the post are not recorded.",
+      "Included as a non-target sceptic."
+    ]
   }
 ]
