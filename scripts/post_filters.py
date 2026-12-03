@@ -6,7 +6,9 @@ counts are attributable to the first failing stage.
 import re
 from datetime import datetime, timezone
 
-from config import MAX_WORDS, MIN_WORDS, WINDOW_END, WINDOW_START
+from config import FAITH_SUBS, MAX_WORDS, MIN_WORDS, WINDOW_END, WINDOW_START
+
+FAITH_SUB_NAMES = set(FAITH_SUBS)
 
 WORD_RE = re.compile(r"[A-Za-z']+")
 
@@ -207,9 +209,8 @@ def segment(post: dict) -> str:
     sub = post.get("subreddit", "")
     if sub == "Deconstruction" or len(SCEPTIC_RE.findall(text)) >= 2:
         return "sceptical"
-    if len(GROWTH_RE.findall(text)) >= 2 and sub in {"Christianity", "TrueChristian", "OpenChristian"}:
-        return "faith_growth"
-    if len(GROWTH_RE.findall(text)) >= 3:
+    growth_hits = len(GROWTH_RE.findall(text))
+    if growth_hits >= 2 or (growth_hits >= 1 and sub in FAITH_SUB_NAMES):
         return "faith_growth"
     return "struggle"
 

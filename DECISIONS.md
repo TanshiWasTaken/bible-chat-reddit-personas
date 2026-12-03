@@ -110,12 +110,13 @@ Confidence rules:
   (and old.reddit redirects to login). The archive serves the same posts with the same ids,
   supports exact UTC date ranges, and lets us request only non-identifying fields.
 - **How:** The window is split into 24 equal slices; for each subreddit and slice the newest
-  60 posts are fetched. The `fields` parameter requests only the whitelist in
+  40 posts are fetched, at most one request per 8 s. The `fields` parameter requests only the whitelist in
   `config.KEEP_FIELDS`, so author/username data is never transferred; a second whitelist
   runs on ingestion. Raw slices are cached in `data/raw/arctic_shift/` (gitignored).
   The archive's `url` field (which carries the title slug) is used only locally to detect
   self posts. The archive reports throttling inside the JSON body ("Timeout. Maybe slow
-  down"), which triggers the same exponential backoff as HTTP 429.
+  down", HTTP 422) with a reset time in `X-Ratelimit-Reset`; the client waits until that
+  reset and retries, with a separate retry budget from real errors.
 - **Cost:** Removed/deleted status reflects capture time, so later removals can slip
   through; persona building re-checks each URL before use. Within a slice, busy subreddits
   only contribute posts from the end of the slice.
@@ -131,3 +132,7 @@ Confidence rules:
 - **Filters (in order, each drop counted once):** window → text post → not removed/deleted →
   not NSFW → 80–2,500 words → English → first-person problem → author not a minor → US
   signal (any non-US cue drops; no US cue drops). Counts are in `docs/collection_report.md`.
+- **Segment tagging:** `sceptical` = r/Deconstruction or ≥2 doubt/deconstruction phrases;
+  `faith_growth` = ≥2 faith-growth phrases, or ≥1 in a faith subreddit; else `struggle`.
+  Subreddit names are normalised to the configured casing (the archive may return e.g.
+  `Stress`).
