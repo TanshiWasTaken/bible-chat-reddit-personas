@@ -1,4 +1,11 @@
-"""HTTP JSON fetch with custom User-Agent, polite spacing, and exponential backoff (stdlib)."""
+"""HTTP JSON fetch with custom User-Agent, polite spacing, and backoff (stdlib).
+
+Two kinds of retry:
+- throttling (HTTP 429, or a payload `retry_if` flags, e.g. the archive's 422 "slow down"):
+  wait until the server's reset time (X-Ratelimit-Reset / Retry-After) when given, else
+  exponential backoff. Throttling is expected, so it has its own generous retry budget.
+- errors (5xx, network): exponential backoff, MAX_RETRIES attempts.
+"""
 import json
 import time
 import urllib.error
@@ -6,65 +13,82 @@ import urllib.request
 
 from config import USER_AGENT
 
-MAX_RETRIES = 6
-BASE_DELAY = 2.0      # seconds; doubles each retry
-MIN_INTERVAL = 1.0    # polite spacing between requests
+MAX_RETRIES = 6          # for 5xx / network errors
+MAX_THROTTLE_WAITS = 40  # for rate-limit responses
+BASE_DELAY = 2.0         # seconds; doubles each retry
+MAX_DELAY = 120.0
 
 _last_request = 0.0
 
 
-def request_json(req: urllib.request.Request, retry_if=None) -> dict:
-    """Send req (User-Agent added if missing); back off on 429/5xx/network errors.
+def _server_wait(headers) -> float | None:
+    for key in ("Retry-After", "X-Ratelimit-Reset"):
+        value = headers.get(key) if headers else None
+        if value:
+            try:
+                return float(value)
+            except ValueError:
+                pass
+    return None
 
-    retry_if: optional predicate on the decoded payload; True means "rate-limited in-body,
-    back off and retry" (some APIs report throttling inside a 200/4xx JSON body).
+
+def request_json(req: urllib.request.Request, retry_if=None, min_interval: float = 1.0) -> dict:
+    """Send req (User-Agent added if missing) and return decoded JSON.
+
+    retry_if: optional predicate on a decoded payload; True means "throttled, retry".
+    min_interval: minimum seconds between consecutive requests from this process.
     """
     global _last_request
     if not req.has_header("User-agent"):
         req.add_header("User-Agent", USER_AGENT)
+    errors = throttles = 0
     delay = BASE_DELAY
-    for attempt in range(MAX_RETRIES + 1):
-        wait = MIN_INTERVAL - (time.monotonic() - _last_request)
+    while True:
+        wait = min_interval - (time.monotonic() - _last_request)
         if wait > 0:
             time.sleep(wait)
         _last_request = time.monotonic()
+        headers, payload, status = None, None, 200
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
-                remaining = resp.headers.get("X-Ratelimit-Remaining")
-                reset = resp.headers.get("X-Ratelimit-Reset")
-                if remaining is not None and reset is not None and float(remaining) < 2:
-                    time.sleep(min(float(reset), 120) + 1)
+                headers = resp.headers
                 payload = json.loads(resp.read().decode("utf-8"))
-            if retry_if and retry_if(payload) and attempt < MAX_RETRIES:
-                print(f"  throttled in body; backing off {delay:.0f}s (attempt {attempt + 1})")
-                time.sleep(delay)
-                delay *= 2
-                continue
-            return payload
         except urllib.error.HTTPError as err:
+            status, headers = err.code, err.headers
             body = err.read().decode("utf-8", errors="replace")
             try:
                 payload = json.loads(body)
             except ValueError:
-                payload = None
-            if retry_if and isinstance(payload, dict) and retry_if(payload):
-                retryable = True
-            else:
-                retryable = err.code == 429 or 500 <= err.code < 600
-            if not retryable or attempt == MAX_RETRIES:
-                raise RuntimeError(f"HTTP {err.code} for {req.full_url}: {body[:300]}") from err
-            retry_after = err.headers.get("Retry-After") or err.headers.get("X-Ratelimit-Reset")
-            try:
-                sleep_for = max(delay, float(retry_after)) if retry_after else delay
-            except ValueError:
-                sleep_for = delay
-            print(f"  HTTP {err.code}; backing off {sleep_for:.0f}s (attempt {attempt + 1})")
-            time.sleep(sleep_for)
-            delay *= 2
-        except (urllib.error.URLError, TimeoutError):
-            if attempt == MAX_RETRIES:
+                payload = {"error": body[:300]}
+        except (urllib.error.URLError, TimeoutError) as err:
+            errors += 1
+            if errors > MAX_RETRIES:
                 raise
-            print(f"  network error; backing off {delay:.0f}s (attempt {attempt + 1})")
+            print(f"  network error ({err}); backing off {delay:.0f}s")
             time.sleep(delay)
-            delay *= 2
-    raise RuntimeError("unreachable")
+            delay = min(delay * 2, MAX_DELAY)
+            continue
+
+        throttled = status == 429 or (retry_if is not None and isinstance(payload, dict) and retry_if(payload))
+        if throttled:
+            throttles += 1
+            if throttles > MAX_THROTTLE_WAITS:
+                raise RuntimeError(f"still throttled after {MAX_THROTTLE_WAITS} waits: {req.full_url}")
+            server = _server_wait(headers)
+            sleep_for = server + 2 if server is not None else delay
+            if server is None:
+                delay = min(delay * 2, MAX_DELAY)
+            print(f"  throttled (HTTP {status}); waiting {sleep_for:.0f}s")
+            time.sleep(sleep_for)
+            continue
+        if 500 <= status < 600:
+            errors += 1
+            if errors > MAX_RETRIES:
+                raise RuntimeError(f"HTTP {status} for {req.full_url}: {payload}")
+            print(f"  HTTP {status}; backing off {delay:.0f}s")
+            time.sleep(delay)
+            delay = min(delay * 2, MAX_DELAY)
+            continue
+        if status != 200:
+            raise RuntimeError(f"HTTP {status} for {req.full_url}: {payload}")
+        return payload

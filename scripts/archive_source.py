@@ -5,14 +5,14 @@ transferred, then whitelists again on ingestion as a second guard.
 """
 import urllib.parse
 import urllib.request
-from datetime import timedelta
 
 from config import KEEP_FIELDS, WINDOW_END, WINDOW_START
 from http_utils import request_json
 
 API_URL = "https://arctic-shift.photon-reddit.com/api/posts/search"
 N_SLICES = 24          # ~15-day slices across the window, for spread over the year
-PER_SLICE = 60
+PER_SLICE = 40         # posts per request; kept small so the archive's budget lasts
+MIN_INTERVAL = 8.0     # seconds between requests (archive allows only a few per minute)
 
 
 def window_slices(n: int = N_SLICES) -> list:
@@ -30,7 +30,11 @@ def fetch_slice(subreddit: str, start, end, limit: int = PER_SLICE) -> list:
         "fields": ",".join(KEEP_FIELDS),
     }
     req = urllib.request.Request(f"{API_URL}?{urllib.parse.urlencode(params)}")
-    payload = request_json(req, retry_if=lambda p: "timeout" in str(p.get("error") or "").lower())
+    payload = request_json(
+        req,
+        retry_if=lambda p: "timeout" in str(p.get("error") or "").lower(),
+        min_interval=MIN_INTERVAL,
+    )
     if payload.get("error"):
         raise RuntimeError(f"archive error for r/{subreddit}: {payload['error']}")
     return [strip_post(p) for p in payload.get("data") or []]

@@ -35,14 +35,14 @@ def fetch_all(refresh: bool) -> dict:
     for sub in SUBREDDITS:
         posts = []
         for start, end in slices:
-            path = RAW_ARCHIVE_DIR / sub / f"{start:%Y%m%d}_{end:%Y%m%d}.jsonl"
+            path = RAW_ARCHIVE_DIR / sub / f"{start:%Y%m%d}_{end:%Y%m%d}_n{archive_source.PER_SLICE}.jsonl"
             if path.exists() and not refresh:
                 rows = read_jsonl(path)
             else:
                 rows = archive_source.fetch_slice(sub, start, end)
                 write_jsonl(path, rows)
             posts.extend(rows)
-        print(f"  r/{sub}: {len(posts)} posts")
+        print(f"  r/{sub}: {len(posts)} posts", flush=True)
         by_sub[sub] = posts
     return by_sub
 
@@ -56,6 +56,8 @@ def run_filters(by_sub: dict):
     seen = set()
     for sub, posts in by_sub.items():
         for post in posts:
+            # The archive's casing can differ (e.g. "Stress"); use the configured name.
+            post = {**post, "subreddit": sub}
             fetched[sub] += 1
             pid = post.get("id")
             if not pid or pid in seen:
@@ -211,8 +213,13 @@ Faith language present (≥2 faith terms): {faith_n} / {len(chosen)}
   drops the post; posts with no US cue are also dropped. `weak` = one cue type, `strong` = ≥2.
   The location itself is never stored.
 - **Minors** (self-stated age under 18 or "in high school") are excluded.
+- **Segments:** `sceptical` = r/Deconstruction or ≥2 doubt/deconstruction phrases;
+  `faith_growth` = ≥2 faith-growth phrases, or ≥1 in a faith subreddit; else `struggle`.
+  A segment that runs short (here `sceptical`, limited by the per-subreddit cap) is backfilled
+  from the others.
 - **Coverage:** equal time slices spread posts across the whole year; within a slice, busy
-  subreddits contribute posts from the end of the slice only.
+  subreddits contribute posts from the end of the slice only (so the first slice starts
+  mid-December 2025 and the last slice is mostly 2026-12-01 to 12-03).
 - **Selection** fills segment quotas (40/35/25), round-robin across subreddits (cap
   {MAX_PER_SUBREDDIT} per subreddit), preferring strong US signal and faith language, then a
   deterministic hash order.
