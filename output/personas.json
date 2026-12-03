@@ -3715,69 +3715,73 @@
   },
   {
     "persona_id": "persona_054",
-    "title": "The city professional drinking just enough to want the vape, then blacking out",
-    "category_tags": ["struggle", "alcohol_misuse", "family_history", "eating_disorder", "denial", "faith_unstated"],
+    "title": "The wife whose husband finally confessed everything, just as a first love came back",
+    "category_tags": ["struggle", "infidelity", "divorce_decision", "emotional_exhaustion", "young_mother", "committed_believer"],
     "source_proof": {
-      "url": "https://www.reddit.com/r/stopdrinking/comments/1u9pjxw/",
-      "subreddit": "r/stopdrinking",
-      "posted_date_utc": "2026-06-19",
+      "url": "https://www.reddit.com/r/ChristianMarriage/comments/1qs73ga/",
+      "subreddit": "r/ChristianMarriage",
+      "posted_date_utc": "2026-01-31",
       "language": "en-US",
-      "region_context": "US: strong signal (moved between several large US cities; US policing). Cities not recorded."
+      "region_context": "US: signal from the selection's language cues; location not stated."
     },
     "grounded_facts": {
       "primary_struggles": [
-        "Regular blackouts, driven by drinking to get buzzed enough to want to vape",
-        "Hiding cans and bottles from friends",
-        "A long family history of alcoholism on both sides",
-        "An eating disorder since her teens that makes alcohol's effect unpredictable"
+        "Years of her husband's infidelity, denial and blame, now finally confessed",
+        "Being left for another woman while their daughter was a toddler, then taken back coldly",
+        "Exhaustion and stress-related illness after years of trying to repair the marriage",
+        "Guilt over a brief meeting and kiss with her first love, who wants another chance"
       ],
-      "emotional_state": "Scared, sad and honest about her denial: 'I know the answer but I am soooo in denial.'",
-      "situation_summary": "A woman in her late 20s or early 30s with a corporate career, who has moved between several US cities. She didn't drink much in her teens, but wine became a nightly habit in a lonely period. After a later move, blackouts became regular, including one at a friend's bachelorette party that ended in a public-intoxication stop. Now she drinks to want to vape, then blacks out at concerts and screenings, has caused rifts with friends and family, and hides her drinking. She knows sobriety is the answer but loves wine with friends.",
+      "emotional_state": "Numb, exhausted and torn. Guilty about the kiss, and grieving how long it took her husband to see the hurt.",
+      "situation_summary": "A woman in her early 30s, married young, with a young daughter. Her husband kissed or cheated with other women several times, including while she was pregnant, denied it, and called her mistrust the problem. When their daughter was a toddler he left for another woman, then returned saying it was mostly for the child. She paid for counselling, read books and suppressed her own feelings until she broke down. Now he has confessed everything, cried, and sought help at church, but she is exhausted. Meanwhile her first boyfriend reached out, flew in to meet her, and they shared a brief kiss. She is torn between repairing the marriage and a man who has only been kind to her.",
       "key_cues_from_post": [
-        "C1: Comes from a long line of alcoholics on both sides.",
-        "C2: Drinks to get buzzed enough to want to vape, then blacks out.",
-        "C3: Has started hiding cans and bottles from friends.",
-        "C4: Has had an eating disorder since her teens, which makes drinking unpredictable.",
-        "C5: Has caused problems with friends and family and is scared.",
-        "C6: Says she knows sobriety is the answer but is in denial.",
-        "C7: No faith cues."
+        "C1: Married young; together almost ten years; has a young daughter.",
+        "C2: Her husband cheated more than once, including during her pregnancy, and denied it for years.",
+        "C3: He left for another woman when their daughter was a toddler, then came back coldly.",
+        "C4: She paid for counselling, bought books, and prayed and cried at church.",
+        "C5: He has now confessed everything, begged forgiveness and sought guidance at church.",
+        "C6: Says her body got sick from prolonged stress, and she feels numb.",
+        "C7: Met her first love for coffee and shared a small kiss; feels guilty.",
+        "C8: Comes from a family where women leave bad husbands; she wanted her daughter to avoid divorce."
       ]
     },
     "inferred_profile": {
-      "life_stage_and_identity": "Inferred: a woman in her late 20s to early 30s, a corporate professional living in a large city with an active social life (C2, C5). Self-aware about family patterns (C1). Assumed: earns a solid salary.",
-      "faith_and_ai_stance": "Inferred: no faith signal (C7). Assumed: comfortable with apps (she found the sobriety subreddit), and might try a sobriety app before a faith app."
+      "life_stage_and_identity": "Inferred: a mother in her early 30s with a preschool-age daughter, who has carried most of the emotional work of the marriage (C1, C4). Shaped by her family's history of divorce (C8).",
+      "faith_and_ai_stance": "Inferred: a praying, churchgoing believer whose faith has been a place to cry and hold on (C4). Her husband comes from a traditional Catholic family. Assumed: would use an app privately to think through a decision she can't talk about openly."
     },
     "bible_chat_funnel_hypotheses": {
       "ad_reaction": {
         "resonates_with": [
-          "A 'one day at a time' sobriety angle with gentle spirituality could intrigue her if it's not preachy (C6). Confidence: low."
+          "'Can trust be rebuilt after betrayal?' speaks to her central question (C2, C5). Confidence: high.",
+          "'Exhausted from fighting for your marriage?' fits C4 and C6. Confidence: medium."
         ],
         "friction_or_rejection": [
-          "Explicit Bible branding is unlikely to fit her identity or social world (C7). Confidence: high.",
-          "Moralising about drinking would feel like judgement she's already giving herself (C5, C6). Confidence: medium."
+          "'God hates divorce, stay and fight' creative ignores ten years of betrayal and could deepen her guilt (C2, C8). Confidence: medium.",
+          "Romantic 'second chance at love' imagery could feel like it's judging or endorsing the kiss she feels guilty about (C7). Confidence: low."
         ]
       },
       "onboarding_and_chat_reaction": {
         "resonates_with": [
-          "An addiction struggle prompt fits, and naming it in an app might help break the denial (C2, C6). Confidence: low."
+          "Struggle prompts for infidelity, divorce and exhaustion let her name all three (C2, C6). Confidence: high.",
+          "AI chat to weigh forgiveness, trust and whether to stay, with Scripture on both sides, fits her decision (C5, C7). Confidence: high.",
+          "Short evening prayers for clarity suit someone who prays at all hours (C4). Confidence: medium."
         ],
         "friction_or_rejection": [
-          "Denomination and Bible version form a wall for a non-believer (C7). Confidence: high.",
-          "The chat must point her to medical and recovery support (blackouts plus an eating disorder are a safety risk), not offer prayer alone (C2, C4). Confidence: medium."
+          "If the chat condemns her for the kiss without acknowledging her husband's years of deceit, she'll feel unheard (C2, C7). Confidence: medium.",
+          "Her stress-related illness and numbness suggest the chat should point her to individual counselling, not only couples work (C6). Confidence: medium."
         ]
       },
       "paywall_and_trial_reaction": {
         "likely_behavior": [
-          "Could afford it, but has no faith motive; she won't convert (C7). Confidence: high.",
-          "Might spend on recovery tools instead (C6). Confidence: low."
+          "She has already paid for counselling and books, so she's willing to spend on help; a 7-day trial is likely (C4). Confidence: medium.",
+          "Would choose monthly ($12.99) over annual ($59.99) while her future is uncertain (C7). Confidence: low."
         ]
       }
     },
     "assumptions": [
-      "Age range assumed from career history; not stated.",
-      "Cities she lived in are deliberately not recorded.",
-      "Income assumed solid from corporate work.",
-      "That she would ever encounter a Bible Chat ad is uncertain (C7)."
+      "Age range derived from marrying young about ten years ago; given as a range only.",
+      "Specific years of events in the post are generalised.",
+      "Her own denomination is not stated; her husband's family is Catholic.",
+      "Income not stated; she was unemployed at one point."
     ]
   },
   {
