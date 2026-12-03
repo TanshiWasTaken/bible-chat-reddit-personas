@@ -230,5 +230,7 @@ persona_054's source turned out to be deleted, which prompted a full check.
 - **Effect:** `select_posts.py` excludes posts marked `deleted` or `removed`, and the stable
   refill replaces only those slots. Each replacement is read in full and its persona
   rewritten, the same as any other exclusion.
+- **Re-check:** a second check of all 100 selected sources, after the refill, found one more
+  post deleted in the meantime (persona_059's); that slot was refilled the same way.
 - **Limits:** a check is a snapshot; posts can disappear later. Re-run it before handing the
   personas over.

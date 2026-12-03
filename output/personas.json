@@ -3964,69 +3964,71 @@
   },
   {
     "persona_id": "persona_059",
-    "title": "The long-haul trucker who feels spiritually blocked after a relationship he financed fell apart",
-    "category_tags": ["struggle", "breakup", "financial_giving", "spiritual_dryness", "divorced", "prayer_request"],
+    "title": "The parent whose two kids were hospitalised months apart, holding the whole family together in prayer",
+    "category_tags": ["struggle", "child_mental_health", "family_crisis", "financial_stress", "spiritual_warfare", "prayer_request"],
     "source_proof": {
-      "url": "https://www.reddit.com/r/ChristianMarriage/comments/1xyzifs/",
-      "subreddit": "r/ChristianMarriage",
-      "posted_date_utc": "2026-11-17",
+      "url": "https://www.reddit.com/r/PrayerRequests/comments/1v070dw/",
+      "subreddit": "r/PrayerRequests",
+      "posted_date_utc": "2026-07-18",
       "language": "en-US",
-      "region_context": "US: weak signal (over-the-road trucking). Location not stated."
+      "region_context": "US: weak signal (American idiom). Location not stated."
     },
     "grounded_facts": {
       "primary_struggles": [
-        "A younger girlfriend he supported financially ended the relationship",
-        "She said he held money over her after a sexual joke he made",
-        "Feeling spiritually drained and blocked",
-        "Long periods on the road alone"
+        "Their daughter was just admitted to a psychiatric facility, months after their son was",
+        "A partner struggling after a death at work, a broken ankle and doubts about his worth",
+        "An older mother whose health is declining and who can't find work",
+        "Money worries and the hope of moving to a house with more resources for the kids"
       ],
-      "emotional_state": "Drained, hurt and spiritually stuck.",
-      "situation_summary": "A divorced man in his late 40s who drives over-the-road trucks. He financially supported a younger girlfriend who has BPD, including buying her a car. After he made a sexual joke, she ended it, saying he held money over her. He feels spiritually drained and blocked and asks for prayer.",
+      "emotional_state": "Overwhelmed and worn down ('it goes on'), but reaching out in faith.",
+      "situation_summary": "A parent whose daughter has just been admitted to a psychiatric facility; their son was admitted a few months earlier. Their boyfriend is struggling after a death connected to his job, a broken ankle and questions about his worth and purpose. Their mother is older, in declining health and unable to find work. Money is tight, and they hope to find a house where the kids can get more support. They see it as a spiritual attack and ask for prayer for the family and their finances.",
       "key_cues_from_post": [
-        "C1: Divorced; in his late 40s.",
-        "C2: Works as an over-the-road trucker.",
-        "C3: Financially supported a younger girlfriend and bought her a car.",
-        "C4: She ended it after a sexual joke, saying he held money over her.",
-        "C5: Feels spiritually drained and blocked.",
-        "C6: Asks for prayer."
+        "C1: Their daughter was just admitted to a psychiatric facility.",
+        "C2: Their son was admitted a few months before.",
+        "C3: Their boyfriend is struggling after a death at work, a broken ankle and doubts about his purpose.",
+        "C4: Their mother is older, in declining health and can't find a job.",
+        "C5: Asks for prayer for finances and for a house with more resources for the kids.",
+        "C6: Frames the hardship as a spiritual attack ('satan')."
       ]
     },
     "inferred_profile": {
-      "life_stage_and_identity": "Inferred: a man in his late 40s, often alone on the road (C1, C2). Generous, perhaps to his own cost (C3).",
-      "faith_and_ai_stance": "Inferred: a believer who feels distant from God right now (C5, C6). Assumed: listens to audio while driving."
+      "life_stage_and_identity": "Inferred: a parent, probably in their 30s or 40s, carrying children, partner and an ageing mother at once (C1 to C4). Gender not stated.",
+      "faith_and_ai_stance": "Inferred: a believer who uses spiritual-warfare language and leans on others' prayers (C5, C6). Assumed: would reach for a phone app in short, stressed moments, not long study sessions."
     },
     "bible_chat_funnel_hypotheses": {
       "ad_reaction": {
         "resonates_with": [
-          "'Feel far from God?' meets C5. Confidence: high.",
-          "Audio or 'on the go' features suit a trucker (C2). Confidence: medium."
+          "'When everything hits at once, you don't have to pray alone' meets C1 to C4. Confidence: high.",
+          "'Praying for your child's mental health' fits C1 and C2. Confidence: medium.",
+          "Spiritual-armour language (Ephesians 6) matches how they frame it (C6). Confidence: medium."
         ],
         "friction_or_rejection": [
-          "Couples-focused content stings after a breakup (C4). Confidence: low."
+          "Prosperity-style 'claim your breakthrough' creative could appeal briefly but disappoint given real money stress (C5). Confidence: low."
         ]
       },
       "onboarding_and_chat_reaction": {
         "resonates_with": [
-          "Audio Bible and short prayers for the road (C2, C6). Confidence: high.",
-          "AI chat on spiritual dryness and renewal fits C5. Confidence: medium."
+          "Ready-made prayers for children, a partner, an ageing parent and finances cover every item they listed (C1, C3, C4, C5). Confidence: high.",
+          "Struggle prompts for family, anxiety and finances apply (C1, C5). Confidence: high.",
+          "A daily verse widget gives a small anchor in a chaotic week (C6). Confidence: medium."
         ],
         "friction_or_rejection": [
-          "Typing long chats while driving isn't possible; voice or short reads matter (C2). Confidence: medium.",
-          "He may not want the chat to point out his part in the breakup, but gentle honesty would help (C4). Confidence: low."
+          "A ~20-step onboarding is a lot for someone this stretched; quick access to prayer matters (C1, C4). Confidence: medium.",
+          "The chat should encourage family support from the children's care teams alongside prayer, and keep 988 visible and free (C1, C2). Confidence: medium."
         ]
       },
       "paywall_and_trial_reaction": {
         "likely_behavior": [
-          "Steady income; could pay for annual ($59.99) if audio features fit his routine (C2). Confidence: low.",
-          "Would start the 7-day trial on a long haul (C2, C5). Confidence: medium."
+          "Tight finances make the free tier most likely (C5). Confidence: high.",
+          "A soft paywall in front of prayers would feel like being charged for help (C5). Confidence: medium."
         ]
       }
     },
     "assumptions": [
-      "Age given as a range only.",
-      "The girlfriend's age is not recorded.",
-      "Denomination not stated.",
-      "Location not stated."
+      "Age range assumed; not stated.",
+      "Gender not stated; kept neutral.",
+      "The children's ages are not stated.",
+      "Denomination not stated."
     ]
   },
   {

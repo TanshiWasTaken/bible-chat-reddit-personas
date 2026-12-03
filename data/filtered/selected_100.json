@@ -1206,24 +1206,23 @@
   },
   {
     "persona_id": "persona_059",
-    "id": "1xyzifs",
-    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1xyzifs/",
-    "subreddit": "ChristianMarriage",
-    "created_utc": "2026-11-17T23:19:34Z",
+    "id": "1v070dw",
+    "url": "https://www.reddit.com/r/PrayerRequests/comments/1v070dw/",
+    "subreddit": "PrayerRequests",
+    "created_utc": "2026-07-18T20:50:18Z",
     "segment": "struggle",
     "themes": [
-      "divorce_separation",
-      "loneliness",
-      "marriage",
+      "dating_relationship",
+      "grief",
       "money_work"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 1404,
+    "word_count": 102,
     "primary_theme": "money_work",
     "faith_stance": "committed",
     "app_stance": "eager",
-    "signal_score": 8.93
+    "signal_score": 6.277
   },
   {
     "persona_id": "persona_060",
