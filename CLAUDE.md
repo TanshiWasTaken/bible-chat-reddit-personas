@@ -75,7 +75,7 @@ A hypothesis with no cue reference is invalid. A cue that drives nothing is fine
 - Scripts are modular and live under `scripts/` (one responsibility per module; shared
   paths/constants in `scripts/config.py`).
 - Raw data goes to `data/raw/` only. `data/raw/` is gitignored and is **never committed**.
-- Sanitised, PII-free intermediate data goes to `data/processed/`.
+- Sanitised, PII-free intermediate data goes to `data/filtered/`.
 - Personas go to `output/personas/`; the viewer goes to `output/viewer/`.
 - Prefer the standard library; add a dependency only with a reason, pinned in
   `requirements.txt`.

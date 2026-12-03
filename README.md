@@ -27,16 +27,18 @@ Source metadata is limited to **post URL, subreddit, UTC date**.
 scripts/
   config.py          # paths, study window, subreddits, segment quotas
   io_utils.py        # utf-8 JSON/JSONL read/write helpers (pathlib only)
-  collect.py         # fetch posts per subreddit; drop author fields at ingestion → data/raw/
-  filter_posts.py    # window, English, US signal, "problem post" check, segment tagging
-  sanitize.py        # paraphrase-ready cue extraction, PII scrub → data/processed/
-  select_posts.py    # fill segment quotas, diversify → data/processed/selected.jsonl
+  http_utils.py      # User-Agent, polite spacing, exponential backoff on 429/5xx
+  archive_source.py  # Arctic Shift archive client; author fields never fetched → data/raw/
+  post_filters.py    # window, text, removed, NSFW, length, English, first-person problem,
+                     # minors, US signal; segment + theme tagging
+  collect_posts.py   # fetch → filter → select ~150 → data/filtered/candidates.json
+                     # + docs/collection_report.md
   build_personas.py  # persona scaffolding + schema; batch helpers
   validate.py        # schema, layer separation, cue refs, window, PII scan, mix report
   build_viewer.py    # static HTML viewer → output/viewer/index.html
 data/
   raw/               # gitignored, never committed
-  processed/         # sanitised, PII-free (url, subreddit, utc date, tags, cues)
+  filtered/          # PII-free candidate index (id, url, subreddit, utc date, tags)
 output/
   personas/          # p001.json … p100.json + personas.jsonl
   viewer/            # static persona browser
@@ -51,8 +53,7 @@ Each step ends in a commit only when it works and passes its checks.
 |---|---|---|
 | 0 | Project rules, decisions, overview | `docs: add CLAUDE.md, DECISIONS.md, README.md` |
 | 1 | Scaffold: config, io utils, requirements | `scaffold: config and utf-8 io helpers` |
-| 2 | Data collection (raw stays local) | `data: add reddit collector (raw gitignored)` |
-| 3 | Filtering + sanitising → candidates | `data: filter and sanitise candidate posts (n=…)` |
+| 2–3 | Collection + filtering → ~150 candidates, drop-off report | `data: collect and filter candidate posts (n=…)` |
 | 4 | Balanced selection of 100 posts | `data: select 100 posts by segment quota` |
 | 5 | Persona schema + validator | `validate: persona schema, cue refs, PII scan` |
 | 6–15 | Personas in 10 batches of 10 | `personas: batch NN (pXXX–pYYY)` |
@@ -73,4 +74,4 @@ Each step ends in a commit only when it works and passes its checks.
 - **Scope limits.** One post ≠ one whole person; personas are hypotheses for design and
   testing, not user research substitutes. US signal is inferred and flagged as strong/weak.
 - **Reproducibility.** Python, `pathlib.Path`, explicit UTF-8; deterministic selection from
-  processed data; validator must pass before any persona batch is committed.
+  filtered data; validator must pass before any persona batch is committed.

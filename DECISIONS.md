@@ -97,7 +97,37 @@ Confidence rules:
 
 - Python, `pathlib.Path`, explicit `encoding="utf-8"` everywhere; modular scripts under
   `scripts/`.
-- Raw data in `data/raw/` (gitignored); sanitised data in `data/processed/`; personas in
+- Raw data in `data/raw/` (gitignored); sanitised data in `data/filtered/`; personas in
   `output/personas/` as one JSON file each, plus a combined export.
-- Reddit access via public endpoints with polite rate limiting and a generic user agent
-  (no personal contact details in requests).
+- HTTP via `scripts/http_utils.py`: generic custom User-Agent (no personal contact details),
+  ≥1 s between requests, exponential backoff on 429/5xx honouring `Retry-After`.
+
+## D8. Data source: Arctic Shift archive
+
+- **Decision:** Posts come from the Arctic Shift Reddit archive
+  (`arctic-shift.photon-reddit.com/api/posts/search`), approved by the project owner.
+- **Why:** Reddit's public JSON endpoints return `403 Blocked` to unauthenticated clients
+  (and old.reddit redirects to login). The archive serves the same posts with the same ids,
+  supports exact UTC date ranges, and lets us request only non-identifying fields.
+- **How:** The window is split into 24 equal slices; for each subreddit and slice the newest
+  60 posts are fetched. The `fields` parameter requests only the whitelist in
+  `config.KEEP_FIELDS`, so author/username data is never transferred; a second whitelist
+  runs on ingestion. Raw slices are cached in `data/raw/arctic_shift/` (gitignored).
+  The archive's `url` field (which carries the title slug) is used only locally to detect
+  self posts. The archive reports throttling inside the JSON body ("Timeout. Maybe slow
+  down"), which triggers the same exponential backoff as HTTP 429.
+- **Cost:** Removed/deleted status reflects capture time, so later removals can slip
+  through; persona building re-checks each URL before use. Within a slice, busy subreddits
+  only contribute posts from the end of the slice.
+
+## D9. Candidate pool and committed fields
+
+- **Decision:** ~150 candidates in `data/filtered/candidates.json` holding only: post id,
+  canonical URL `https://www.reddit.com/r/<sub>/comments/<id>/`, subreddit, UTC datetime, and
+  derived tags (`segment`, `themes`, `us_signal`, `faith_signal`, `word_count`).
+- **Why:** Titles and text can identify people and are raw content; URL title slugs can contain
+  names or places, so the slug is dropped (the short URL still resolves).
+- **How:** Persona building reads full text locally from `data/raw/` by post id.
+- **Filters (in order, each drop counted once):** window → text post → not removed/deleted →
+  not NSFW → 80–2,500 words → English → first-person problem → author not a minor → US
+  signal (any non-US cue drops; no US cue drops). Counts are in `docs/collection_report.md`.
