@@ -36,7 +36,7 @@ KEEP_FIELDS = (
 TARGET_CANDIDATES = 150
 # Segment shares for the candidate pool (DECISIONS.md D4).
 SEGMENT_SHARES = {"struggle": 0.40, "faith_growth": 0.35, "sceptical": 0.25}
-MAX_PER_SUBREDDIT = 18
+MAX_PER_SUBREDDIT = 24
 
 MIN_WORDS = 80
 MAX_WORDS = 2500
