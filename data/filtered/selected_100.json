@@ -25,26 +25,27 @@
   },
   {
     "persona_id": "persona_002",
-    "id": "1xxgg4i",
-    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1xxgg4i/",
+    "id": "1rjggqk",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1rjggqk/",
     "subreddit": "ChristianMarriage",
-    "created_utc": "2026-11-16T04:45:45Z",
+    "created_utc": "2026-03-03T05:03:56Z",
     "segment": "faith_growth",
     "themes": [
+      "addiction",
+      "dating_relationship",
       "depression",
       "divorce_separation",
-      "loneliness",
+      "doubt_deconstruction",
       "marriage",
-      "money_work",
       "spiritual_growth"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 1219,
+    "word_count": 584,
     "primary_theme": "marriage",
-    "faith_stance": "committed",
-    "app_stance": "eager",
-    "signal_score": 9.8
+    "faith_stance": "wavering",
+    "app_stance": "conditional",
+    "signal_score": 7.82
   },
   {
     "persona_id": "persona_003",
@@ -69,26 +70,25 @@
   },
   {
     "persona_id": "persona_004",
-    "id": "1sbtpfz",
-    "url": "https://www.reddit.com/r/relationship_advice/comments/1sbtpfz/",
+    "id": "1qfimr0",
+    "url": "https://www.reddit.com/r/relationship_advice/comments/1qfimr0/",
     "subreddit": "relationship_advice",
-    "created_utc": "2026-04-03T23:46:08Z",
+    "created_utc": "2026-01-17T17:06:05Z",
     "segment": "struggle",
     "themes": [
       "addiction",
       "anxiety",
       "dating_relationship",
-      "grief",
-      "marriage",
+      "loneliness",
       "money_work"
     ],
-    "us_signal": "strong",
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 1322,
+    "word_count": 1182,
     "primary_theme": "addiction",
     "faith_stance": "faith_adjacent",
     "app_stance": "open",
-    "signal_score": 9.346
+    "signal_score": 9.46
   },
   {
     "persona_id": "persona_005",
@@ -135,28 +135,23 @@
   },
   {
     "persona_id": "persona_007",
-    "id": "1u9pomo",
-    "url": "https://www.reddit.com/r/Marriage/comments/1u9pomo/",
-    "subreddit": "Marriage",
-    "created_utc": "2026-06-19T02:28:44Z",
+    "id": "1t31bxf",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1t31bxf/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-05-03T23:43:56Z",
     "segment": "faith_growth",
     "themes": [
-      "depression",
-      "divorce_separation",
-      "family_conflict",
-      "health",
-      "loneliness",
+      "dating_relationship",
       "marriage",
-      "money_work",
       "spiritual_growth"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 1330,
+    "word_count": 105,
     "primary_theme": "marriage",
     "faith_stance": "committed",
     "app_stance": "eager",
-    "signal_score": 9.762
+    "signal_score": 5.327
   },
   {
     "persona_id": "persona_008",
@@ -226,25 +221,24 @@
   },
   {
     "persona_id": "persona_011",
-    "id": "1thqo40",
-    "url": "https://www.reddit.com/r/Divorce/comments/1thqo40/",
+    "id": "1t34av7",
+    "url": "https://www.reddit.com/r/Divorce/comments/1t34av7/",
     "subreddit": "Divorce",
-    "created_utc": "2026-05-19T15:38:24Z",
+    "created_utc": "2026-05-04T01:57:43Z",
     "segment": "struggle",
     "themes": [
       "anxiety",
-      "dating_relationship",
       "divorce_separation",
-      "marriage",
-      "money_work"
+      "loneliness",
+      "marriage"
     ],
     "us_signal": "strong",
     "faith_signal": true,
-    "word_count": 1238,
-    "primary_theme": "marriage",
+    "word_count": 423,
+    "primary_theme": "divorce_separation",
     "faith_stance": "faith_adjacent",
     "app_stance": "open",
-    "signal_score": 9.124
+    "signal_score": 8.115
   },
   {
     "persona_id": "persona_012",
@@ -311,25 +305,22 @@
   },
   {
     "persona_id": "persona_015",
-    "id": "1uzg3it",
-    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1uzg3it/",
+    "id": "1sa257r",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1sa257r/",
     "subreddit": "ChristianMarriage",
-    "created_utc": "2026-07-17T23:47:40Z",
+    "created_utc": "2026-04-02T00:18:06Z",
     "segment": "faith_growth",
     "themes": [
-      "dating_relationship",
-      "divorce_separation",
-      "doubt_deconstruction",
       "marriage",
       "spiritual_growth"
     ],
-    "us_signal": "strong",
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 1041,
+    "word_count": 181,
     "primary_theme": "marriage",
-    "faith_stance": "wavering",
-    "app_stance": "conditional",
-    "signal_score": 8.986
+    "faith_stance": "committed",
+    "app_stance": "open",
+    "signal_score": 5.489
   },
   {
     "persona_id": "persona_016",
@@ -353,26 +344,23 @@
   },
   {
     "persona_id": "persona_017",
-    "id": "1vq1zmk",
-    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1vq1zmk/",
+    "id": "1tgc9vo",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1tgc9vo/",
     "subreddit": "ChristianMarriage",
-    "created_utc": "2026-08-16T16:47:34Z",
+    "created_utc": "2026-05-18T04:49:35Z",
     "segment": "faith_growth",
     "themes": [
       "dating_relationship",
-      "divorce_separation",
-      "grief",
-      "health",
       "marriage",
       "spiritual_growth"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 671,
+    "word_count": 376,
     "primary_theme": "marriage",
     "faith_stance": "committed",
-    "app_stance": "eager",
-    "signal_score": 8.933
+    "app_stance": "open",
+    "signal_score": 5.394
   },
   {
     "persona_id": "persona_018",
@@ -436,47 +424,46 @@
   },
   {
     "persona_id": "persona_021",
-    "id": "1ttdt7u",
-    "url": "https://www.reddit.com/r/stress/comments/1ttdt7u/",
-    "subreddit": "stress",
-    "created_utc": "2026-06-01T01:37:04Z",
+    "id": "1v0wo73",
+    "url": "https://www.reddit.com/r/Christianity/comments/1v0wo73/",
+    "subreddit": "Christianity",
+    "created_utc": "2026-07-19T17:32:00Z",
     "segment": "struggle",
     "themes": [
-      "depression",
-      "marriage",
-      "money_work"
-    ],
-    "us_signal": "strong",
-    "faith_signal": false,
-    "word_count": 732,
-    "primary_theme": "money_work",
-    "faith_stance": "secular_unstated",
-    "app_stance": "conditional",
-    "signal_score": 8.664
-  },
-  {
-    "persona_id": "persona_022",
-    "id": "1w5gb83",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1w5gb83/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-09-02T17:05:27Z",
-    "segment": "faith_growth",
-    "themes": [
-      "anxiety",
-      "dating_relationship",
-      "divorce_separation",
-      "loneliness",
-      "marriage",
-      "money_work",
-      "spiritual_growth"
+      "doubt_deconstruction",
+      "grief"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 839,
-    "primary_theme": "marriage",
+    "word_count": 1016,
+    "primary_theme": "grief",
+    "faith_stance": "wavering",
+    "app_stance": "conditional",
+    "signal_score": 6.502
+  },
+  {
+    "persona_id": "persona_022",
+    "id": "1w61l9k",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1w61l9k/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-09-03T08:36:54Z",
+    "segment": "faith_growth",
+    "themes": [
+      "depression",
+      "divorce_separation",
+      "health",
+      "loneliness",
+      "marriage",
+      "money_work"
+    ],
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 328,
+    "primary_theme": "divorce_separation",
     "faith_stance": "committed",
     "app_stance": "eager",
-    "signal_score": 8.899
+    "signal_score": 7.426,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_023",
@@ -525,47 +512,43 @@
   },
   {
     "persona_id": "persona_025",
-    "id": "1xzg3o5",
-    "url": "https://www.reddit.com/r/TrueChristian/comments/1xzg3o5/",
+    "id": "1umwzfn",
+    "url": "https://www.reddit.com/r/TrueChristian/comments/1umwzfn/",
     "subreddit": "TrueChristian",
-    "created_utc": "2026-11-18T14:08:06Z",
+    "created_utc": "2026-07-04T02:22:41Z",
     "segment": "faith_growth",
     "themes": [
-      "addiction",
-      "caregiving",
-      "loneliness",
-      "money_work",
-      "spiritual_growth"
+      "grief",
+      "health"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 738,
-    "primary_theme": "addiction",
-    "faith_stance": "wavering",
-    "app_stance": "conditional",
-    "signal_score": 8.872
+    "word_count": 293,
+    "primary_theme": "health",
+    "faith_stance": "committed",
+    "app_stance": "eager",
+    "signal_score": 7.21,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_026",
-    "id": "1qtbxk7",
-    "url": "https://www.reddit.com/r/Divorce/comments/1qtbxk7/",
-    "subreddit": "Divorce",
-    "created_utc": "2026-02-01T21:49:44Z",
+    "id": "1ppc26o",
+    "url": "https://www.reddit.com/r/CaregiverSupport/comments/1ppc26o/",
+    "subreddit": "CaregiverSupport",
+    "created_utc": "2025-12-17T23:49:50Z",
     "segment": "struggle",
     "themes": [
-      "dating_relationship",
-      "divorce_separation",
+      "caregiving",
       "grief",
-      "marriage",
-      "money_work"
+      "health"
     ],
-    "us_signal": "strong",
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 725,
-    "primary_theme": "divorce_separation",
+    "word_count": 185,
+    "primary_theme": "caregiving",
     "faith_stance": "faith_adjacent",
     "app_stance": "open",
-    "signal_score": 8.6
+    "signal_score": 6.044
   },
   {
     "persona_id": "persona_027",
@@ -590,44 +573,42 @@
   },
   {
     "persona_id": "persona_028",
-    "id": "1wx0jt5",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1wx0jt5/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-10-03T23:04:54Z",
+    "id": "1vo1e6r",
+    "url": "https://www.reddit.com/r/Deconstruction/comments/1vo1e6r/",
+    "subreddit": "Deconstruction",
+    "created_utc": "2026-08-14T08:23:08Z",
     "segment": "sceptical",
     "themes": [
-      "addiction",
-      "depression",
+      "dating_relationship",
       "doubt_deconstruction",
-      "grief",
-      "spiritual_growth"
+      "marriage"
     ],
-    "us_signal": "strong",
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 881,
-    "primary_theme": "depression",
+    "word_count": 519,
+    "primary_theme": "dating_relationship",
     "faith_stance": "deconstructing",
     "app_stance": "resistant",
-    "signal_score": 8.234
+    "signal_score": 8.058
   },
   {
     "persona_id": "persona_029",
-    "id": "1spfshy",
-    "url": "https://www.reddit.com/r/Marriage/comments/1spfshy/",
-    "subreddit": "Marriage",
-    "created_utc": "2026-04-19T01:50:13Z",
+    "id": "1xzes84",
+    "url": "https://www.reddit.com/r/TrueChristian/comments/1xzes84/",
+    "subreddit": "TrueChristian",
+    "created_utc": "2026-11-18T13:07:30Z",
     "segment": "struggle",
     "themes": [
-      "family_conflict",
-      "marriage"
+      "addiction",
+      "doubt_deconstruction"
     ],
-    "us_signal": "strong",
-    "faith_signal": false,
-    "word_count": 628,
-    "primary_theme": "marriage",
-    "faith_stance": "secular_unstated",
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 338,
+    "primary_theme": "addiction",
+    "faith_stance": "wavering",
     "app_stance": "conditional",
-    "signal_score": 8.549
+    "signal_score": 4.808
   },
   {
     "persona_id": "persona_030",
@@ -655,62 +636,62 @@
   },
   {
     "persona_id": "persona_031",
-    "id": "1r6145l",
-    "url": "https://www.reddit.com/r/stress/comments/1r6145l/",
-    "subreddit": "stress",
-    "created_utc": "2026-02-16T05:30:35Z",
+    "id": "1t388hf",
+    "url": "https://www.reddit.com/r/lonely/comments/1t388hf/",
+    "subreddit": "lonely",
+    "created_utc": "2026-05-04T05:11:03Z",
     "segment": "struggle",
     "themes": [
-      "caregiving",
-      "health",
+      "family_conflict",
+      "loneliness",
       "money_work"
     ],
-    "us_signal": "strong",
-    "faith_signal": false,
-    "word_count": 263,
-    "primary_theme": "money_work",
-    "faith_stance": "secular_unstated",
-    "app_stance": "conditional",
-    "signal_score": 6.658
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 260,
+    "primary_theme": "loneliness",
+    "faith_stance": "faith_adjacent",
+    "app_stance": "open",
+    "signal_score": 6.258
   },
   {
     "persona_id": "persona_032",
-    "id": "1wvgxc3",
-    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1wvgxc3/",
-    "subreddit": "ChristianMarriage",
-    "created_utc": "2026-10-02T01:20:22Z",
+    "id": "1x9k87e",
+    "url": "https://www.reddit.com/r/TrueChristian/comments/1x9k87e/",
+    "subreddit": "TrueChristian",
+    "created_utc": "2026-10-19T01:39:18Z",
     "segment": "faith_growth",
-    "themes": [
-      "marriage",
-      "spiritual_growth"
-    ],
-    "us_signal": "strong",
+    "themes": [],
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 676,
-    "primary_theme": "spiritual_growth",
+    "word_count": 269,
+    "primary_theme": "general_distress",
     "faith_stance": "committed",
     "app_stance": "eager",
-    "signal_score": 8.787
+    "signal_score": 6.43,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_033",
-    "id": "1tujjxu",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1tujjxu/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-06-02T07:23:24Z",
+    "id": "1pygdca",
+    "url": "https://www.reddit.com/r/Deconstruction/comments/1pygdca/",
+    "subreddit": "Deconstruction",
+    "created_utc": "2025-12-29T07:52:48Z",
     "segment": "sceptical",
     "themes": [
-      "doubt_deconstruction",
-      "loneliness",
+      "anxiety",
+      "dating_relationship",
+      "family_conflict",
+      "grief",
       "marriage"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 669,
-    "primary_theme": "doubt_deconstruction",
+    "word_count": 672,
+    "primary_theme": "dating_relationship",
     "faith_stance": "deconstructing",
-    "app_stance": "resistant",
-    "signal_score": 8.055
+    "app_stance": "conditional",
+    "signal_score": 7.895
   },
   {
     "persona_id": "persona_034",
@@ -735,24 +716,23 @@
   },
   {
     "persona_id": "persona_035",
-    "id": "1r6y0gu",
-    "url": "https://www.reddit.com/r/Christianity/comments/1r6y0gu/",
-    "subreddit": "Christianity",
-    "created_utc": "2026-02-17T05:55:10Z",
+    "id": "1qspuqy",
+    "url": "https://www.reddit.com/r/PrayerRequests/comments/1qspuqy/",
+    "subreddit": "PrayerRequests",
+    "created_utc": "2026-02-01T05:35:28Z",
     "segment": "faith_growth",
     "themes": [
       "dating_relationship",
-      "doubt_deconstruction",
-      "loneliness",
-      "spiritual_growth"
+      "loneliness"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 499,
+    "word_count": 797,
     "primary_theme": "loneliness",
-    "faith_stance": "wavering",
-    "app_stance": "conditional",
-    "signal_score": 8.664
+    "faith_stance": "committed",
+    "app_stance": "eager",
+    "signal_score": 7.836,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_036",
@@ -856,41 +836,43 @@
   },
   {
     "persona_id": "persona_041",
-    "id": "1thtovv",
-    "url": "https://www.reddit.com/r/relationship_advice/comments/1thtovv/",
-    "subreddit": "relationship_advice",
-    "created_utc": "2026-05-19T17:21:05Z",
+    "id": "1x9jw45",
+    "url": "https://www.reddit.com/r/Divorce/comments/1x9jw45/",
+    "subreddit": "Divorce",
+    "created_utc": "2026-10-19T01:22:13Z",
     "segment": "struggle",
     "themes": [
-      "addiction",
-      "anxiety",
-      "dating_relationship"
-    ],
-    "us_signal": "strong",
-    "faith_signal": false,
-    "word_count": 1466,
-    "primary_theme": "anxiety",
-    "faith_stance": "secular_unstated",
-    "app_stance": "conditional",
-    "signal_score": 8.171
-  },
-  {
-    "persona_id": "persona_042",
-    "id": "1wjtcby",
-    "url": "https://www.reddit.com/r/TrueChristian/comments/1wjtcby/",
-    "subreddit": "TrueChristian",
-    "created_utc": "2026-09-18T15:28:46Z",
-    "segment": "faith_growth",
-    "themes": [
-      "spiritual_growth"
+      "divorce_separation",
+      "marriage",
+      "money_work"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 216,
-    "primary_theme": "spiritual_growth",
+    "word_count": 496,
+    "primary_theme": "money_work",
+    "faith_stance": "faith_adjacent",
+    "app_stance": "open",
+    "signal_score": 7.946
+  },
+  {
+    "persona_id": "persona_042",
+    "id": "1w5ocdy",
+    "url": "https://www.reddit.com/r/PrayerRequests/comments/1w5ocdy/",
+    "subreddit": "PrayerRequests",
+    "created_utc": "2026-09-02T21:49:00Z",
+    "segment": "faith_growth",
+    "themes": [
+      "anxiety",
+      "depression"
+    ],
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 107,
+    "primary_theme": "depression",
     "faith_stance": "committed",
-    "app_stance": "eager",
-    "signal_score": 6.412
+    "app_stance": "open",
+    "signal_score": 5.731,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_043",
@@ -917,23 +899,26 @@
   },
   {
     "persona_id": "persona_044",
-    "id": "1umo2r2",
-    "url": "https://www.reddit.com/r/Divorce/comments/1umo2r2/",
-    "subreddit": "Divorce",
-    "created_utc": "2026-07-03T19:42:38Z",
+    "id": "1pmre05",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1pmre05/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2025-12-14T22:46:40Z",
     "segment": "struggle",
     "themes": [
-      "anxiety",
+      "divorce_separation",
+      "family_conflict",
       "grief",
-      "marriage"
+      "health",
+      "marriage",
+      "money_work"
     ],
-    "us_signal": "strong",
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 690,
-    "primary_theme": "marriage",
-    "faith_stance": "faith_adjacent",
+    "word_count": 401,
+    "primary_theme": "grief",
+    "faith_stance": "committed",
     "app_stance": "open",
-    "signal_score": 8.16
+    "signal_score": 7.961
   },
   {
     "persona_id": "persona_045",
@@ -975,24 +960,28 @@
   },
   {
     "persona_id": "persona_047",
-    "id": "1xz8x7n",
-    "url": "https://www.reddit.com/r/TrueChristian/comments/1xz8x7n/",
+    "id": "1ppiglo",
+    "url": "https://www.reddit.com/r/TrueChristian/comments/1ppiglo/",
     "subreddit": "TrueChristian",
-    "created_utc": "2026-11-18T07:13:40Z",
+    "created_utc": "2025-12-18T05:05:57Z",
     "segment": "faith_growth",
     "themes": [
-      "anxiety",
+      "addiction",
       "dating_relationship",
-      "marriage",
-      "spiritual_growth"
+      "depression",
+      "grief",
+      "health",
+      "loneliness",
+      "marriage"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 482,
-    "primary_theme": "anxiety",
+    "word_count": 418,
+    "primary_theme": "addiction",
     "faith_stance": "committed",
-    "app_stance": "eager",
-    "signal_score": 7.944
+    "app_stance": "open",
+    "signal_score": 7.133,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_048",
@@ -1120,47 +1109,43 @@
   },
   {
     "persona_id": "persona_054",
-    "id": "1qs73ga",
-    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1qs73ga/",
-    "subreddit": "ChristianMarriage",
-    "created_utc": "2026-01-31T16:38:28Z",
+    "id": "1v0iako",
+    "url": "https://www.reddit.com/r/PrayerRequests/comments/1v0iako/",
+    "subreddit": "PrayerRequests",
+    "created_utc": "2026-07-19T05:52:39Z",
     "segment": "struggle",
     "themes": [
-      "addiction",
-      "anxiety",
-      "dating_relationship",
-      "divorce_separation",
       "health",
-      "marriage",
       "money_work"
-    ],
-    "us_signal": "strong",
-    "faith_signal": true,
-    "word_count": 936,
-    "primary_theme": "marriage",
-    "faith_stance": "committed",
-    "app_stance": "open",
-    "signal_score": 9.033
-  },
-  {
-    "persona_id": "persona_055",
-    "id": "1w5sqgo",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1w5sqgo/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-09-03T00:53:41Z",
-    "segment": "faith_growth",
-    "themes": [
-      "addiction",
-      "anxiety",
-      "spiritual_growth"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 421,
-    "primary_theme": "anxiety",
+    "word_count": 223,
+    "primary_theme": "health",
     "faith_stance": "committed",
     "app_stance": "eager",
-    "signal_score": 7.522
+    "signal_score": 5.08
+  },
+  {
+    "persona_id": "persona_055",
+    "id": "1y9ul9e",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1y9ul9e/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-12-01T05:08:57Z",
+    "segment": "faith_growth",
+    "themes": [
+      "dating_relationship",
+      "divorce_separation",
+      "marriage"
+    ],
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 191,
+    "primary_theme": "divorce_separation",
+    "faith_stance": "committed",
+    "app_stance": "open",
+    "signal_score": 5.658,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_056",
@@ -1183,23 +1168,23 @@
   },
   {
     "persona_id": "persona_057",
-    "id": "1q0sj75",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1q0sj75/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-01-01T01:29:40Z",
+    "id": "1spjdl7",
+    "url": "https://www.reddit.com/r/Christianity/comments/1spjdl7/",
+    "subreddit": "Christianity",
+    "created_utc": "2026-04-19T04:50:27Z",
     "segment": "faith_growth",
     "themes": [
-      "divorce_separation",
-      "doubt_deconstruction",
-      "spiritual_growth"
+      "anxiety",
+      "loneliness"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 273,
-    "primary_theme": "spiritual_growth",
-    "faith_stance": "wavering",
-    "app_stance": "conditional",
-    "signal_score": 7.236
+    "word_count": 364,
+    "primary_theme": "anxiety",
+    "faith_stance": "committed",
+    "app_stance": "eager",
+    "signal_score": 7.215,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_058",
@@ -1221,23 +1206,24 @@
   },
   {
     "persona_id": "persona_059",
-    "id": "1pphryl",
-    "url": "https://www.reddit.com/r/TrueOffMyChest/comments/1pphryl/",
-    "subreddit": "TrueOffMyChest",
-    "created_utc": "2025-12-18T04:29:25Z",
+    "id": "1xyzifs",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1xyzifs/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-11-17T23:19:34Z",
     "segment": "struggle",
     "themes": [
-      "dating_relationship",
+      "divorce_separation",
+      "loneliness",
       "marriage",
       "money_work"
     ],
-    "us_signal": "strong",
-    "faith_signal": false,
-    "word_count": 469,
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 1404,
     "primary_theme": "money_work",
-    "faith_stance": "secular_unstated",
-    "app_stance": "conditional",
-    "signal_score": 7.952
+    "faith_stance": "committed",
+    "app_stance": "eager",
+    "signal_score": 8.93
   },
   {
     "persona_id": "persona_060",
@@ -1262,24 +1248,22 @@
   },
   {
     "persona_id": "persona_061",
-    "id": "1tho2v4",
-    "url": "https://www.reddit.com/r/GriefSupport/comments/1tho2v4/",
-    "subreddit": "GriefSupport",
-    "created_utc": "2026-05-19T14:07:33Z",
+    "id": "1r6rdca",
+    "url": "https://www.reddit.com/r/Marriage/comments/1r6rdca/",
+    "subreddit": "Marriage",
+    "created_utc": "2026-02-17T00:41:20Z",
     "segment": "struggle",
     "themes": [
-      "anxiety",
-      "grief",
-      "health",
-      "spiritual_growth"
+      "dating_relationship",
+      "marriage"
     ],
-    "us_signal": "strong",
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 594,
-    "primary_theme": "grief",
+    "word_count": 584,
+    "primary_theme": "marriage",
     "faith_stance": "faith_adjacent",
     "app_stance": "open",
-    "signal_score": 7.908
+    "signal_score": 7.832
   },
   {
     "persona_id": "persona_062",
@@ -1345,21 +1329,20 @@
   },
   {
     "persona_id": "persona_065",
-    "id": "1thqpw0",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1thqpw0/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-05-19T15:40:07Z",
+    "id": "1q1v5nd",
+    "url": "https://www.reddit.com/r/Christianity/comments/1q1v5nd/",
+    "subreddit": "Christianity",
+    "created_utc": "2026-01-02T10:21:37Z",
     "segment": "faith_growth",
-    "themes": [
-      "spiritual_growth"
-    ],
+    "themes": [],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 294,
-    "primary_theme": "spiritual_growth",
+    "word_count": 215,
+    "primary_theme": "general_distress",
     "faith_stance": "committed",
-    "app_stance": "eager",
-    "signal_score": 7.102
+    "app_stance": "open",
+    "signal_score": 5.418,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_066",
@@ -1464,40 +1447,43 @@
   },
   {
     "persona_id": "persona_071",
-    "id": "1thqm44",
-    "url": "https://www.reddit.com/r/Anxiety/comments/1thqm44/",
-    "subreddit": "Anxiety",
-    "created_utc": "2026-05-19T15:36:25Z",
+    "id": "1tgalpe",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1tgalpe/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-05-18T03:27:41Z",
     "segment": "struggle",
     "themes": [
-      "anxiety",
-      "dating_relationship"
-    ],
-    "us_signal": "strong",
-    "faith_signal": false,
-    "word_count": 284,
-    "primary_theme": "dating_relationship",
-    "faith_stance": "secular_unstated",
-    "app_stance": "conditional",
-    "signal_score": 7.206
-  },
-  {
-    "persona_id": "persona_072",
-    "id": "1x8uigd",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1x8uigd/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-10-18T04:56:38Z",
-    "segment": "faith_growth",
-    "themes": [
-      "spiritual_growth"
+      "addiction",
+      "dating_relationship",
+      "marriage"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 533,
-    "primary_theme": "spiritual_growth",
+    "word_count": 386,
+    "primary_theme": "addiction",
     "faith_stance": "committed",
     "app_stance": "open",
-    "signal_score": 6.944
+    "signal_score": 6.791
+  },
+  {
+    "persona_id": "persona_072",
+    "id": "1wwnfzq",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1wwnfzq/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-10-03T13:35:57Z",
+    "segment": "faith_growth",
+    "themes": [
+      "addiction",
+      "anxiety"
+    ],
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 559,
+    "primary_theme": "addiction",
+    "faith_stance": "committed",
+    "app_stance": "open",
+    "signal_score": 6.747,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_073",
@@ -1558,22 +1544,24 @@
   },
   {
     "persona_id": "persona_076",
-    "id": "1spkbvh",
-    "url": "https://www.reddit.com/r/relationship_advice/comments/1spkbvh/",
-    "subreddit": "relationship_advice",
-    "created_utc": "2026-04-19T05:42:06Z",
+    "id": "1un12ik",
+    "url": "https://www.reddit.com/r/PrayerRequests/comments/1un12ik/",
+    "subreddit": "PrayerRequests",
+    "created_utc": "2026-07-04T05:57:53Z",
     "segment": "struggle",
     "themes": [
-      "dating_relationship",
-      "marriage"
+      "anxiety",
+      "depression",
+      "health",
+      "money_work"
     ],
-    "us_signal": "strong",
-    "faith_signal": false,
-    "word_count": 413,
-    "primary_theme": "marriage",
-    "faith_stance": "secular_unstated",
-    "app_stance": "conditional",
-    "signal_score": 7.586
+    "us_signal": "weak",
+    "faith_signal": true,
+    "word_count": 184,
+    "primary_theme": "anxiety",
+    "faith_stance": "committed",
+    "app_stance": "eager",
+    "signal_score": 6.214
   },
   {
     "persona_id": "persona_077",
@@ -1638,45 +1626,38 @@
   },
   {
     "persona_id": "persona_080",
-    "id": "1u7j9w2",
-    "url": "https://www.reddit.com/r/Deconstruction/comments/1u7j9w2/",
+    "id": "1ukdabb",
+    "url": "https://www.reddit.com/r/Deconstruction/comments/1ukdabb/",
     "subreddit": "Deconstruction",
-    "created_utc": "2026-06-16T16:58:43Z",
+    "created_utc": "2026-07-01T06:01:43Z",
     "segment": "sceptical",
     "themes": [
-      "divorce_separation",
       "doubt_deconstruction",
-      "grief"
+      "health"
     ],
-    "us_signal": "strong",
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 492,
-    "primary_theme": "doubt_deconstruction",
+    "word_count": 606,
+    "primary_theme": "health",
     "faith_stance": "deconstructing",
-    "app_stance": "resistant",
-    "signal_score": 6.841
+    "app_stance": "conditional",
+    "signal_score": 8.169
   },
   {
     "persona_id": "persona_081",
-    "id": "1wizioj",
-    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1wizioj/",
-    "subreddit": "ChristianMarriage",
-    "created_utc": "2026-09-17T16:54:54Z",
+    "id": "1umztwj",
+    "url": "https://www.reddit.com/r/TrueChristian/comments/1umztwj/",
+    "subreddit": "TrueChristian",
+    "created_utc": "2026-07-04T04:49:59Z",
     "segment": "struggle",
-    "themes": [
-      "depression",
-      "divorce_separation",
-      "grief",
-      "marriage",
-      "money_work"
-    ],
-    "us_signal": "strong",
+    "themes": [],
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 849,
-    "primary_theme": "marriage",
+    "word_count": 91,
+    "primary_theme": "general_distress",
     "faith_stance": "committed",
     "app_stance": "open",
-    "signal_score": 9.225
+    "signal_score": 4.369
   },
   {
     "persona_id": "persona_082",
@@ -1698,23 +1679,25 @@
   },
   {
     "persona_id": "persona_083",
-    "id": "1qt3mqc",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1qt3mqc/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-02-01T16:51:52Z",
+    "id": "1ppdrps",
+    "url": "https://www.reddit.com/r/Deconstruction/comments/1ppdrps/",
+    "subreddit": "Deconstruction",
+    "created_utc": "2025-12-18T01:07:36Z",
     "segment": "sceptical",
     "themes": [
-      "addiction",
+      "divorce_separation",
       "doubt_deconstruction",
+      "grief",
+      "health",
       "spiritual_growth"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 357,
-    "primary_theme": "addiction",
+    "word_count": 261,
+    "primary_theme": "grief",
     "faith_stance": "deconstructing",
-    "app_stance": "conditional",
-    "signal_score": 6.518
+    "app_stance": "resistant",
+    "signal_score": 7.879
   },
   {
     "persona_id": "persona_084",
@@ -1756,41 +1739,44 @@
   },
   {
     "persona_id": "persona_086",
-    "id": "1sbs22y",
-    "url": "https://www.reddit.com/r/TrueOffMyChest/comments/1sbs22y/",
-    "subreddit": "TrueOffMyChest",
-    "created_utc": "2026-04-03T22:35:21Z",
+    "id": "1u9tsau",
+    "url": "https://www.reddit.com/r/PrayerRequests/comments/1u9tsau/",
+    "subreddit": "PrayerRequests",
+    "created_utc": "2026-06-19T05:59:43Z",
     "segment": "struggle",
     "themes": [
-      "depression",
-      "family_conflict"
-    ],
-    "us_signal": "strong",
-    "faith_signal": false,
-    "word_count": 590,
-    "primary_theme": "depression",
-    "faith_stance": "secular_unstated",
-    "app_stance": "conditional",
-    "signal_score": 6.587
-  },
-  {
-    "persona_id": "persona_087",
-    "id": "1wwsc6d",
-    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1wwsc6d/",
-    "subreddit": "ChristianMarriage",
-    "created_utc": "2026-10-03T17:07:33Z",
-    "segment": "faith_growth",
-    "themes": [
-      "marriage",
-      "spiritual_growth"
+      "health"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 385,
-    "primary_theme": "marriage",
+    "word_count": 94,
+    "primary_theme": "health",
     "faith_stance": "committed",
     "app_stance": "open",
-    "signal_score": 6.727
+    "signal_score": 4.833
+  },
+  {
+    "persona_id": "persona_087",
+    "id": "1wx04dj",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1wx04dj/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-10-03T22:43:45Z",
+    "segment": "faith_growth",
+    "themes": [
+      "addiction",
+      "divorce_separation",
+      "loneliness",
+      "marriage",
+      "money_work"
+    ],
+    "us_signal": "strong",
+    "faith_signal": true,
+    "word_count": 1433,
+    "primary_theme": "marriage",
+    "faith_stance": "committed",
+    "app_stance": "eager",
+    "signal_score": 9.978,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_088",
@@ -1929,23 +1915,24 @@
   },
   {
     "persona_id": "persona_095",
-    "id": "1qeqzfi",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1qeqzfi/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-01-16T20:18:57Z",
+    "id": "1r6uafw",
+    "url": "https://www.reddit.com/r/TrueChristian/comments/1r6uafw/",
+    "subreddit": "TrueChristian",
+    "created_utc": "2026-02-17T02:50:53Z",
     "segment": "faith_growth",
     "themes": [
-      "doubt_deconstruction",
-      "money_work",
-      "spiritual_growth"
+      "addiction",
+      "anxiety",
+      "depression"
     ],
-    "us_signal": "strong",
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 626,
-    "primary_theme": "doubt_deconstruction",
-    "faith_stance": "wavering",
-    "app_stance": "conditional",
-    "signal_score": 5.539
+    "word_count": 290,
+    "primary_theme": "addiction",
+    "faith_stance": "committed",
+    "app_stance": "open",
+    "signal_score": 6.239,
+    "regex_segment": "struggle"
   },
   {
     "persona_id": "persona_096",

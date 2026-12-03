@@ -3,6 +3,9 @@
 Usage:
     python scripts/collect_posts.py            # fetch (cached per slice) + filter + select
     python scripts/collect_posts.py --refresh  # ignore cached raw slices and refetch
+    python scripts/collect_posts.py --extend struggle=120,sceptical=200,faith_growth=200
+        # keep candidates.json as is and append up to N new posts per segment from the
+        # cached raw slices (no fetching); the collection report is left unchanged
 
 Outputs:
     data/raw/arctic_shift/<sub>/*.jsonl  raw slices (author fields never fetched; gitignored)
@@ -21,7 +24,7 @@ from config import (
     RAW_DIR, SEGMENT_SHARES, STRUGGLE_SUBS, SUBREDDITS, TARGET_CANDIDATES,
     WINDOW_END, WINDOW_START,
 )
-from io_utils import read_jsonl, write_json, write_jsonl, write_text
+from io_utils import read_json, read_jsonl, write_json, write_jsonl, write_text
 import post_filters as pf
 
 RAW_ARCHIVE_DIR = RAW_DIR / "arctic_shift"
@@ -143,6 +146,24 @@ def select(passed: list) -> list:
     return sorted(chosen, key=lambda c: (c["segment"], c["subreddit"], c["created_utc"]))
 
 
+def extend(passed: list, existing: list, quotas: dict) -> list:
+    """Append new candidates per segment, keeping every existing candidate and its order.
+
+    Used when published sources die and the pool runs dry. Order within a segment: faith
+    language first (closest to the app's audience), then strong US signal, then hash order.
+    """
+    have = {c["id"] for c in existing}
+    fresh = [to_candidate(p) for p in passed if p["id"] not in have]
+    fresh.sort(key=lambda c: (not c["faith_signal"], c["us_signal"] != "strong", stable_rank(c["id"])))
+    added, taken = [], Counter()
+    for c in fresh:
+        if taken[c["segment"]] < quotas.get(c["segment"], 0):
+            added.append(c)
+            taken[c["segment"]] += 1
+    print(f"extend: added {dict(taken)}")
+    return existing + sorted(added, key=lambda c: (c["segment"], c["subreddit"], c["created_utc"]))
+
+
 # --- Report --------------------------------------------------------------------
 def md_table(headers: list, rows: list) -> str:
     lines = ["| " + " | ".join(headers) + " |", "|" + "---|" * len(headers)]
@@ -238,10 +259,17 @@ Faith language present (≥2 faith terms): {faith_n} / {len(chosen)}
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--refresh", action="store_true", help="refetch raw listings")
+    parser.add_argument("--extend", metavar="SEG=N,...", help="append new candidates per segment")
     args = parser.parse_args()
 
-    by_sub = fetch_all(args.refresh)
+    by_sub = fetch_all(args.refresh and not args.extend)
     fetched, dupes, drops, passed = run_filters(by_sub)
+    if args.extend:
+        quotas = {k: int(v) for k, v in (kv.split("=") for kv in args.extend.split(","))}
+        out = extend(passed, read_json(CANDIDATES_PATH), quotas)
+        write_json(CANDIDATES_PATH, out)
+        print(f"candidates: {len(out)}; wrote {CANDIDATES_PATH.relative_to(CANDIDATES_PATH.parents[2])}")
+        return 0
     chosen = select(passed)
     write_json(CANDIDATES_PATH, chosen)
     write_text(COLLECTION_REPORT_PATH, build_report(fetched, dupes, drops, passed, chosen))

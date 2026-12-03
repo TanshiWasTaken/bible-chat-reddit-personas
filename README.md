@@ -35,7 +35,8 @@ scripts/
                      # minors, US signal; segment + theme tagging
   collect_posts.py   # fetch → filter → select ~150 → data/filtered/candidates.json
                      # + docs/collection_report.md
-  check_live.py      # are sources still on Reddit? official API, app-only token from .env
+                     # --extend SEG=N,... adds candidates from cached raw slices (no fetch)
+  check_live.py      # are sources still on Reddit? Redditapis API, key `API` in .env
                      # → data/filtered/source_status.json (id → live/deleted/removed)
   build_personas.py  # persona scaffolding + schema; batch helpers
   validate.py        # schema, layer separation, cue refs, window, PII scan, mix report

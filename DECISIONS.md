@@ -197,21 +197,38 @@ Confidence rules:
 
 Arctic Shift keeps a copy of each post as it was archived, so a post the author later
 deleted, or a moderator removed, still looks fine in our data while its URL shows nothing.
-persona_054's source turned out to be deleted.
+persona_054's source turned out to be deleted, which prompted a full check.
 
-- **How we check:** Reddit blocks unauthenticated scripts and its public pages return a block
-  page, so `scripts/check_live.py` uses the official API (`/api/info`, 100 posts per call)
-  with an app-only token. Credentials live in the gitignored `.env`
-  (`REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET`) and are never committed.
-- **What is read:** only the removal marker and the body's `[deleted]`/`[removed]`
-  placeholder. Author fields are never read. A post whose author account is gone but whose
-  text is still visible counts as live.
+- **How we check:** Reddit blocks unauthenticated scripts and its own API is heavily
+  limited, so `scripts/check_live.py` uses the Redditapis HTTP API
+  (https://docs.redditapis.com/docs/). A bulk lookup (`by_id`, 100 posts per call) comes
+  first; only posts it doesn't return get a single `post/:id/visibility` call. The key lives
+  in the gitignored `.env` as `API=...` and is never committed.
+- **What is read:** only the body's `[deleted]`/`[removed]` placeholder and the removal
+  fields. Author fields come back in responses but are never read or stored. A post whose
+  author account is gone but whose text is still visible counts as live.
+- **Fitness first:** to keep API use down, only candidates that already pass every selection
+  filter are checked, and a post with a recorded status is never checked twice
+  (`--all` forces a re-check).
 - **What is stored:** `data/filtered/source_status.json` maps post id → `live`, `deleted`,
-  `removed` or `unavailable`, plus the check time. `--mark-dead ID,...` records a post
-  confirmed gone by hand.
-- **Effect:** `select_posts.py` excludes any post that isn't `live`, and the stable refill
-  replaces only those slots. The replacement is read in full and its persona rewritten, the
-  same as any other exclusion.
+  `removed` or `unresolved`, plus the check time. `--mark-dead ID,...` records a post
+  confirmed gone by hand. `unresolved` is reported, not excluded.
+- **Result of the first full check:** 59 of the original 150 candidates were gone
+  (15 deleted, 44 removed), including 35 of the 100 selected sources. Five were confirmed dead
+  by hand before acting on the result.
+- **Refilling:** the original pool couldn't cover 35 slots, so `collect_posts.py --extend`
+  added 242 new candidates from the already-fetched raw slices (no new fetching): 120
+  struggle, 121 sceptical, 1 faith_growth. Those passing the filters were then checked
+  (237 checked, 168 live). Reading the live replacements led to 23 more manual exclusions
+  (non-US, minors, self-harm wording, non-problem posts, identifying detail), recorded in
+  `MANUAL_EXCLUDE_LIVE_REFILL`.
+- **Faith-growth substitution:** the new slices held almost no posts the regex tags
+  `faith_growth`. To keep the 40/35/25 split, an empty faith_growth slot may take a
+  `struggle` post from a faith subreddit whose author is a committed believer with a faith
+  signal. The selection keeps the original tag as `regex_segment`, each such post was read
+  before use, and its persona says so in `assumptions`.
+- **Effect:** `select_posts.py` excludes posts marked `deleted` or `removed`, and the stable
+  refill replaces only those slots. Each replacement is read in full and its persona
+  rewritten, the same as any other exclusion.
 - **Limits:** a check is a snapshot; posts can disappear later. Re-run it before handing the
   personas over.
-
