@@ -176,4 +176,15 @@ Confidence rules:
   repeating a primary theme, faith stance or app stance. Selection is deterministic.
 - **Order:** each block of 20 mirrors the 8/7/5 segment mix, so every persona batch is mixed.
 - **Personas may correct tags:** a persona's own analysis, written from a full reading of the
-  post, wins over the keyword tags.
+  post, wins over the keyword tags. Example: persona_023 was tagged `sceptical` because his
+  wife is pulling away from faith; he is a committed believer, so the persona is tagged
+  `faith_growth` (batch 02 is therefore 8/8/4).
+- **Slots are stable once personas exist:** re-running `select_posts.py` keeps every
+  existing persona_id → post mapping and refills only slots whose post was newly excluded,
+  with the best remaining post of the same segment. `--fresh` does a full reselection and is
+  only for before any persona is written.
+- **Exclusions found while writing a batch** go into the manual list with a reason and are
+  refilled the same way. Reasons so far: non-US cues the filters missed (a stated non-US legal
+  age, southern-hemisphere seasons, having moved abroad), a possible minor, an active medical
+  or substance crisis with ambiguous self-harm wording, and abuse in a church youth setting
+  where the poster may have been a minor. Every replacement is read in full before use.
