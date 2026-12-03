@@ -192,3 +192,26 @@ Confidence rules:
   poster's own suicidal thoughts in wording the pattern misses ("no desire to live", "if I end
   things"). Phrases like "end things" are too common in relationship posts to add to the
   regex, so these are caught by reading each post and excluded by hand.
+
+## D11. Checking that sources are still live
+
+Arctic Shift keeps a copy of each post as it was archived, so a post the author later
+deleted, or a moderator removed, still looks fine in our data while its URL shows nothing.
+persona_054's source turned out to be deleted.
+
+- **How we check:** Reddit blocks unauthenticated scripts and its public pages return a block
+  page, so `scripts/check_live.py` uses the official API (`/api/info`, 100 posts per call)
+  with an app-only token. Credentials live in the gitignored `.env`
+  (`REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET`) and are never committed.
+- **What is read:** only the removal marker and the body's `[deleted]`/`[removed]`
+  placeholder. Author fields are never read. A post whose author account is gone but whose
+  text is still visible counts as live.
+- **What is stored:** `data/filtered/source_status.json` maps post id → `live`, `deleted`,
+  `removed` or `unavailable`, plus the check time. `--mark-dead ID,...` records a post
+  confirmed gone by hand.
+- **Effect:** `select_posts.py` excludes any post that isn't `live`, and the stable refill
+  replaces only those slots. The replacement is read in full and its persona rewritten, the
+  same as any other exclusion.
+- **Limits:** a check is a snapshot; posts can disappear later. Re-run it before handing the
+  personas over.
+

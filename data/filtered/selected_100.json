@@ -1120,24 +1120,27 @@
   },
   {
     "persona_id": "persona_054",
-    "id": "1u9pjxw",
-    "url": "https://www.reddit.com/r/stopdrinking/comments/1u9pjxw/",
-    "subreddit": "stopdrinking",
-    "created_utc": "2026-06-19T02:22:15Z",
+    "id": "1qs73ga",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1qs73ga/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-01-31T16:38:28Z",
     "segment": "struggle",
     "themes": [
       "addiction",
+      "anxiety",
       "dating_relationship",
-      "loneliness",
+      "divorce_separation",
+      "health",
+      "marriage",
       "money_work"
     ],
     "us_signal": "strong",
-    "faith_signal": false,
-    "word_count": 621,
-    "primary_theme": "addiction",
-    "faith_stance": "secular_unstated",
-    "app_stance": "conditional",
-    "signal_score": 8.021
+    "faith_signal": true,
+    "word_count": 936,
+    "primary_theme": "marriage",
+    "faith_stance": "committed",
+    "app_stance": "open",
+    "signal_score": 9.033
   },
   {
     "persona_id": "persona_055",

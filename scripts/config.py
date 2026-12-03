@@ -7,6 +7,8 @@ DATA_DIR = ROOT / "data"
 RAW_DIR = DATA_DIR / "raw"            # gitignored, never committed
 FILTERED_DIR = DATA_DIR / "filtered"  # committed, PII-free
 CANDIDATES_PATH = FILTERED_DIR / "candidates.json"
+# Live/deleted status per candidate post, written by check_live.py (PII-free).
+SOURCE_STATUS_PATH = FILTERED_DIR / "source_status.json"
 DOCS_DIR = ROOT / "docs"
 COLLECTION_REPORT_PATH = DOCS_DIR / "collection_report.md"
 

@@ -16,7 +16,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from config import CANDIDATES_PATH, FAITH_SUBS, FILTERED_DIR, RAW_DIR
+from config import CANDIDATES_PATH, FAITH_SUBS, FILTERED_DIR, RAW_DIR, SOURCE_STATUS_PATH
 from io_utils import read_json, read_jsonl, write_json
 import post_filters as pf
 
@@ -180,12 +180,16 @@ def signal_score(cand: dict, text: str) -> float:
 
 def enrich(cands: list, raw: dict) -> tuple:
     pool, excluded = [], Counter()
+    status = read_json(SOURCE_STATUS_PATH)["posts"] if SOURCE_STATUS_PATH.exists() else {}
     for cand in cands:
         post = raw.get(cand["id"])
         if post is None:
             excluded["raw_text_missing"] += 1
             continue
         text = pf.full_text(post)
+        if status.get(cand["id"], "live") != "live":
+            excluded["source_not_live"] += 1
+            continue
         if cand["id"] in MANUAL_EXCLUDE:
             excluded["manual_review"] += 1
             continue
