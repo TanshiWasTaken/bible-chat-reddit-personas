@@ -53,17 +53,22 @@ def run_filters(by_sub: dict):
     dupes = Counter()
     drops = defaultdict(Counter)      # stage -> subreddit -> n
     passed = []
-    seen = set()
+    seen, seen_text = set(), set()
     for sub, posts in by_sub.items():
         for post in posts:
             # The archive's casing can differ (e.g. "Stress"); use the configured name.
             post = {**post, "subreddit": sub}
             fetched[sub] += 1
             pid = post.get("id")
-            if not pid or pid in seen:
+            # Reposts: same opening 60 words under a new id count as duplicates.
+            body_words = pf.words(post.get("selftext"))
+            text_key = " ".join(body_words[:60]) if len(body_words) >= 30 else ""
+            if not pid or pid in seen or (text_key and text_key in seen_text):
                 dupes[sub] += 1
                 continue
             seen.add(pid)
+            if text_key:
+                seen_text.add(text_key)
             for stage, keep in pf.FILTER_STAGES:
                 if not keep(post):
                     drops[stage][sub] += 1
@@ -212,8 +217,10 @@ Faith language present (≥2 faith terms): {faith_n} / {len(chosen)}
   "mom"). Any non-US cue (other currencies, UK/AU/CA/IN spelling or places, metric units)
   drops the post; posts with no US cue are also dropped. `weak` = one cue type, `strong` = ≥2.
   The location itself is never stored.
-- **Minors** (self-stated age under 18 or "in high school") are excluded.
-- **Segments:** `sceptical` = r/Deconstruction or ≥2 doubt/deconstruction phrases;
+- **Duplicates** include reposts: a post whose first 60 words match an earlier post.
+- **Minors** (self-stated age under 18, "in high school", a grade, e.g. "I'm currently 17F")
+  are excluded. Curly apostrophes are normalised first.
+- **Segments:** `sceptical` = r/Deconstruction, or ≥2 doubt/deconstruction phrases plus faith language;
   `faith_growth` = ≥2 faith-growth phrases, or ≥1 in a faith subreddit; else `struggle`.
   A segment that runs short (here `sceptical`, limited by the per-subreddit cap) is backfilled
   from the others.

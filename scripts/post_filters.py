@@ -60,16 +60,23 @@ NON_US_CUES = re.compile(
     r"\bprovince\b|\bontario\b|\bquebec\b|\bbritish columbia\b|\balberta\b|\bthe uk\b|"
     r"\bin england\b|\bscotland\b|\bireland\b|\baustralia\b|\bnew zealand\b|\bindia\b|"
     r"\bphilippines\b|\bnigeria\b|\bkenya\b|\bsouth africa\b|\bpakistan\b|\bcanada\b|"
-    r"\bcanadian\b|\bkms?\b|\bkilometres?\b|\bmetres?\b|\bcelsius\b|°c\b)",
+    r"\bcanadian\b|\bkms?\b|\bkilometres?\b|\bmetres?\b|\bcelsius\b|°c\b|"
+    r"\bpoland\b|\bpolish\b|\bbrazil\w*|\bportugal\b|\bgermany\b|\bnetherlands\b|\bdutch\b|"
+    r"\bdenmark\b|\bdanish\b|\bsweden\b|\bnorway\b|\bfinland\b|\bthailand\b|\bmalaysia\b|"
+    r"\bsingapore\b|\bindonesia\b|\bvietnam\b|\bclass 1[0-2]th\b|\b1[0-2]th class\b|"
+    r"\b(using|use) (an? )?(ai|app|google|translator) to translate|\bgoogle translate\b|"
+    r"\bdon't speak english\b|\benglish is(n't| not) my (first|native|main) language\b)",
     re.IGNORECASE,
 )
 
 # --- Minors (excluded: not the target market, and higher privacy risk) ------
 MINOR_RE = re.compile(
-    r"(\b(i'?m|i am|im)\s+(a\s+)?(1[0-7]|[89])\b(?!\s*(%|percent|days?|weeks?|months?|hours?|minutes?|k\b))"
+    r"(\b(i'?m|i am|im)\s+((currently|only|just|now|turning)\s+)?(a\s+)?(1[0-7]|[89])\s?[mf]?\b"
+    r"(?!\s*(%|percent|days?|weeks?|months?|hours?|minutes?|k\b|years? (sober|clean|married)))"
     r"|[\(\[]\s*(1[0-7])\s*[mfMF]\s*[\)\]]|[\(\[]\s*[mfMF]\s*(1[0-7])\s*[\)\]]"
     r"|\b(1[0-7])\s*(y/?o|yo|years? old)\b(?=[^.]{0,20}\b(i|me|my)\b)"
-    r"|\bi'?m in (middle|high) school\b)",
+    r"|\bi'?m in (middle|high) school\b|\bi'?m a (freshman|sophomore|junior|senior) in (hs|high school)\b"
+    r"|\bi'?m in (6th|7th|8th|9th|10th|11th|12th) grade\b)",
     re.IGNORECASE,
 )
 
@@ -78,14 +85,16 @@ SCEPTIC_RE = re.compile(
     r"\b(deconstruct\w*|doubt\w*|losing (my )?faith|lost (my )?faith|leaving (the )?(church|faith)|"
     r"left the church|church hurt|religious trauma|purity culture|atheis\w*|agnostic|"
     r"don'?t believe|not sure (if )?i believe|is god real|eternal (torment|punishment)|unanswered prayer|"
-    r"why would god|god is silent|spiritual abuse|hypocri\w*)",
+    r"why would god|god is silent|spiritual abuse|hypocri\w*|problem of evil|"
+    r"(can't|cannot|don't) believe in god|believe in god anymore|questioning (my )?faith)",
     re.IGNORECASE,
 )
 GROWTH_RE = re.compile(
     r"\b(read(ing)? the bible|bible reading|devotion\w*|quiet time|prayer life|pray more|"
     r"how (do|should) i pray|closer to god|grow(ing)? (in|my) faith|new (believer|christian)|"
     r"just got saved|baptis\w*|scripture|verse|study the bible|walk with (god|christ)|"
-    r"discipline|consisten\w*|spiritual (dry|growth)|lukewarm|relationship with god)\b",
+    r"spiritual discipline\w*|consisten\w* (in|with) (my )?(prayer|praying|bible|faith|church|reading)|"
+    r"spiritual (dry|growth)|lukewarm|relationship with god)\b",
     re.IGNORECASE,
 )
 FAITH_RE = re.compile(
@@ -94,7 +103,8 @@ FAITH_RE = re.compile(
 )
 
 THEMES = {
-    "grief": r"\b(grie\w*|died|passed away|death|funeral|loss of)\b",
+    "grief": r"\b(grie\w*|died|passed away|passed|death|funeral|loss of|lost my (mom|dad|mother|father|"
+             r"husband|wife|son|daughter|baby|brother|sister|best friend))\b",
     "marriage": r"\b(husband|wife|marriage|married|spouse)\b",
     "divorce_separation": r"\b(divorc\w*|separat\w*|custody)\b",
     "dating_relationship": r"\b(boyfriend|girlfriend|dating|breakup|broke up|partner)\b",
@@ -105,7 +115,10 @@ THEMES = {
     "caregiving": r"\b(caregiv\w*|dementia|alzheimer\w*|hospice|taking care of (my )?(mom|dad|parent))\b",
     "money_work": r"\b(job|laid off|fired|rent|bills|debt|money|paycheck)\b",
     "health": r"\b(diagnos\w*|cancer|chronic|surgery|illness|hospital)\b",
-    "family_conflict": r"\b(parents|in-laws|my (mom|dad|mother|father)|siblings?)\b",
+    "family_conflict": r"\b(in-laws?|estranged|toxic (family|parents|mom|dad|mother|father)|"
+                       r"family (drama|conflict|issues)|(my|our) (mom|dad|mother|father|parents|family|"
+                       r"sister|brother|siblings?) (won't|doesn't|don't|refuses?|never|always|yell\w*|"
+                       r"blames?|judg\w*|disapprov\w*|kicked))\b",
     "doubt_deconstruction": SCEPTIC_RE.pattern,
     "spiritual_growth": GROWTH_RE.pattern,
 }
@@ -113,12 +126,20 @@ THEME_RES = {name: re.compile(pat, re.IGNORECASE) for name, pat in THEMES.items(
 
 
 # --- Helpers -----------------------------------------------------------------
+QUOTE_MAP = str.maketrans({"’": "'", "‘": "'", "ʼ": "'", "“": '"', "”": '"'})
+
+
+def normalize(text: str) -> str:
+    """Straighten curly quotes so I’m and I'm match the same patterns."""
+    return (text or "").translate(QUOTE_MAP)
+
+
 def words(text: str) -> list:
-    return [w.lower() for w in WORD_RE.findall(text or "")]
+    return [w.lower() for w in WORD_RE.findall(normalize(text))]
 
 
 def full_text(post: dict) -> str:
-    return f"{post.get('title') or ''}\n{post.get('selftext') or ''}"
+    return normalize(f"{post.get('title') or ''}\n{post.get('selftext') or ''}")
 
 
 # --- Stages ------------------------------------------------------------------
@@ -207,7 +228,8 @@ FILTER_STAGES = [
 def segment(post: dict) -> str:
     text = full_text(post)
     sub = post.get("subreddit", "")
-    if sub == "Deconstruction" or len(SCEPTIC_RE.findall(text)) >= 2:
+    # "doubt" alone is often about a partner or oneself, so faith language is required too.
+    if sub == "Deconstruction" or (len(SCEPTIC_RE.findall(text)) >= 2 and faith_signal(post)):
         return "sceptical"
     growth_hits = len(GROWTH_RE.findall(text))
     if growth_hits >= 2 or (growth_hits >= 1 and sub in FAITH_SUB_NAMES):

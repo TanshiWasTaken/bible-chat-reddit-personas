@@ -118,8 +118,10 @@ Confidence rules:
   down", HTTP 422) with a reset time in `X-Ratelimit-Reset`; the client waits until that
   reset and retries, with a separate retry budget from real errors.
 - **Cost:** Removed/deleted status reflects capture time, so later removals can slip
-  through; persona building re-checks each URL before use. Within a slice, busy subreddits
-  only contribute posts from the end of the slice.
+  through. Live status cannot be re-checked automatically (Reddit returns 403 without
+  sign-in), so a persona's source link may later show as removed; the persona stays valid
+  as a record of the post at capture time. Within a slice, busy subreddits only contribute
+  posts from the end of the slice.
 
 ## D9. Candidate pool and committed fields
 
@@ -129,10 +131,45 @@ Confidence rules:
 - **Why:** Titles and text can identify people and are raw content; URL title slugs can contain
   names or places, so the slug is dropped (the short URL still resolves).
 - **How:** Persona building reads full text locally from `data/raw/` by post id.
-- **Filters (in order, each drop counted once):** window → text post → not removed/deleted →
+- **Filters (in order, each drop counted once):** de-duplication (same id, or a repost whose
+  first 60 words match an earlier post) → window → text post → not removed/deleted →
   not NSFW → 80–2,500 words → English → first-person problem → author not a minor → US
   signal (any non-US cue drops; no US cue drops). Counts are in `docs/collection_report.md`.
-- **Segment tagging:** `sceptical` = r/Deconstruction or ≥2 doubt/deconstruction phrases;
-  `faith_growth` = ≥2 faith-growth phrases, or ≥1 in a faith subreddit; else `struggle`.
+- **Minors and non-US:** curly apostrophes are normalised before matching (so "I’m 14" is
+  caught); "I'm currently 17F", "freshman in HS" and grade mentions count as minors; other
+  countries, "class 12th", and translated or non-native-English posts count as non-US.
+- **Segment tagging:** `sceptical` = r/Deconstruction, or ≥2 doubt/deconstruction phrases
+  *and* faith language (relationship "doubts" alone don't count); `faith_growth` = ≥2
+  faith-growth phrases, or ≥1 in a faith subreddit; else `struggle`. Generic words like
+  "discipline" or "consistent" only count when tied to prayer, Bible, faith or church.
   Subreddit names are normalised to the configured casing (the archive may return e.g.
   `Stress`).
+
+## D10. Selecting the 100 persona sources
+
+- **Decision:** `scripts/select_posts.py` picks 100 of the 150 candidates into
+  `data/filtered/selected_100.json`, which also fixes the persona id order.
+- **Excluded first:**
+  - Posts describing active suicidal intent or self-harm. A funnel and paywall analysis
+    is not an appropriate frame for someone in acute crisis.
+  - Posts that are not first-hand problems: announcements, debates, poems, testimonies
+    addressed to others.
+  - A short manual-review list in the script, each id with its reason.
+- **Signal score:** length near ~600 words, first-person density, emotional language, concrete
+  detail (time spans, family, work, church), explicit help-seeking, app-relevant cues
+  (scripture, prayer, AI/phone/online mentions), and theme breadth; small bonus for a strong
+  US signal.
+- **Tags added (selection aids, not persona facts):**
+  - `primary_theme`: the dominant struggle. Broad themes (family, money, marriage, dating)
+    are down-weighted so the specific struggle surfaces.
+  - `faith_stance`: `committed` / `wavering` / `deconstructing` / `faith_adjacent` /
+    `secular_unstated`.
+  - `app_stance`: predicted openness to an AI Bible companion. `eager` = committed and
+    actively seeking scripture, prayer or guidance; `open` = seeking comfort; `conditional`
+    = unsettled or secular, needs proof of value; `resistant` = deconstructing or
+    church-hurt.
+- **Balancing:** hard segment quotas 40/35/25; at most 20 per subreddit; soft penalties for
+  repeating a primary theme, faith stance or app stance. Selection is deterministic.
+- **Order:** each block of 20 mirrors the 8/7/5 segment mix, so every persona batch is mixed.
+- **Personas may correct tags:** a persona's own analysis, written from a full reading of the
+  post, wins over the keyword tags.
