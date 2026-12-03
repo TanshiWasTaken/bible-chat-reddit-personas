@@ -74,6 +74,15 @@ MANUAL_EXCLUDE_BATCH_04 = {
     "1wgqlfq": "possible minor (homeschooled, lives with parents); father pastors a small church, identifying",
 }
 MANUAL_EXCLUDE.update(MANUAL_EXCLUDE_BATCH_04)
+# Added after reading the source posts for persona_081–100.
+MANUAL_EXCLUDE_BATCH_05 = {
+    "1w61vrb": "describes planning violence against a specific person while in high school; not a fit for a funnel persona",
+    "1veu87c": "may be non-US (speaks of 'North America' and 'the states' from outside)",
+    "1thb0rq": "likely the same poster as persona_065's source (same day, same verse, same wording)",
+    "1qsrnak": "promotes the poster's own app with a link (identifying); not a problem post",
+    "1s9tbry": "a short devotional, not a problem post",
+}
+MANUAL_EXCLUDE.update(MANUAL_EXCLUDE_BATCH_05)
 
 HELP_RE = re.compile(r"\?|\b(advice|what (do|should) i do|help me|any tips|how do i|please pray)\b", re.I)
 EMOTION_RE = re.compile(

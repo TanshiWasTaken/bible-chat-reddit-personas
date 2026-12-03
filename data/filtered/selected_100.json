@@ -1655,23 +1655,25 @@
   },
   {
     "persona_id": "persona_081",
-    "id": "1w61vrb",
-    "url": "https://www.reddit.com/r/TrueOffMyChest/comments/1w61vrb/",
-    "subreddit": "TrueOffMyChest",
-    "created_utc": "2026-09-03T08:54:45Z",
+    "id": "1wizioj",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1wizioj/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-09-17T16:54:54Z",
     "segment": "struggle",
     "themes": [
-      "dating_relationship",
       "depression",
-      "grief"
+      "divorce_separation",
+      "grief",
+      "marriage",
+      "money_work"
     ],
     "us_signal": "strong",
-    "faith_signal": false,
-    "word_count": 388,
-    "primary_theme": "grief",
-    "faith_stance": "secular_unstated",
-    "app_stance": "conditional",
-    "signal_score": 6.673
+    "faith_signal": true,
+    "word_count": 849,
+    "primary_theme": "marriage",
+    "faith_stance": "committed",
+    "app_stance": "open",
+    "signal_score": 9.225
   },
   {
     "persona_id": "persona_082",
@@ -1731,23 +1733,23 @@
   },
   {
     "persona_id": "persona_085",
-    "id": "1veu87c",
-    "url": "https://www.reddit.com/r/Christianity/comments/1veu87c/",
-    "subreddit": "Christianity",
-    "created_utc": "2026-08-03T23:58:09Z",
+    "id": "1r57jrv",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1r57jrv/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-02-15T06:30:59Z",
     "segment": "faith_growth",
     "themes": [
-      "doubt_deconstruction",
+      "marriage",
       "money_work",
       "spiritual_growth"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 454,
-    "primary_theme": "doubt_deconstruction",
-    "faith_stance": "wavering",
-    "app_stance": "conditional",
-    "signal_score": 6.574
+    "word_count": 346,
+    "primary_theme": "marriage",
+    "faith_stance": "committed",
+    "app_stance": "open",
+    "signal_score": 6.945
   },
   {
     "persona_id": "persona_086",
@@ -1770,22 +1772,22 @@
   },
   {
     "persona_id": "persona_087",
-    "id": "1thb0rq",
-    "url": "https://www.reddit.com/r/OpenChristian/comments/1thb0rq/",
-    "subreddit": "OpenChristian",
-    "created_utc": "2026-05-19T03:39:40Z",
+    "id": "1wwsc6d",
+    "url": "https://www.reddit.com/r/ChristianMarriage/comments/1wwsc6d/",
+    "subreddit": "ChristianMarriage",
+    "created_utc": "2026-10-03T17:07:33Z",
     "segment": "faith_growth",
     "themes": [
-      "grief",
+      "marriage",
       "spiritual_growth"
     ],
     "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 223,
-    "primary_theme": "spiritual_growth",
-    "faith_stance": "wavering",
-    "app_stance": "conditional",
-    "signal_score": 6.459
+    "word_count": 385,
+    "primary_theme": "marriage",
+    "faith_stance": "committed",
+    "app_stance": "open",
+    "signal_score": 6.727
   },
   {
     "persona_id": "persona_088",
