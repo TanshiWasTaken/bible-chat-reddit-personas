@@ -876,22 +876,21 @@
   },
   {
     "persona_id": "persona_042",
-    "id": "1q1tu5a",
-    "url": "https://www.reddit.com/r/Christianity/comments/1q1tu5a/",
-    "subreddit": "Christianity",
-    "created_utc": "2026-01-02T09:00:03Z",
+    "id": "1wjtcby",
+    "url": "https://www.reddit.com/r/TrueChristian/comments/1wjtcby/",
+    "subreddit": "TrueChristian",
+    "created_utc": "2026-09-18T15:28:46Z",
     "segment": "faith_growth",
     "themes": [
-      "loneliness",
       "spiritual_growth"
     ],
-    "us_signal": "strong",
+    "us_signal": "weak",
     "faith_signal": true,
-    "word_count": 582,
-    "primary_theme": "loneliness",
+    "word_count": 216,
+    "primary_theme": "spiritual_growth",
     "faith_stance": "committed",
     "app_stance": "eager",
-    "signal_score": 8.362
+    "signal_score": 6.412
   },
   {
     "persona_id": "persona_043",
@@ -1102,22 +1101,22 @@
   },
   {
     "persona_id": "persona_053",
-    "id": "1w32zg9",
-    "url": "https://www.reddit.com/r/Deconstruction/comments/1w32zg9/",
+    "id": "1uzib0o",
+    "url": "https://www.reddit.com/r/Deconstruction/comments/1uzib0o/",
     "subreddit": "Deconstruction",
-    "created_utc": "2026-08-31T04:14:15Z",
+    "created_utc": "2026-07-18T01:28:44Z",
     "segment": "sceptical",
     "themes": [
       "doubt_deconstruction",
-      "loneliness"
+      "grief"
     ],
-    "us_signal": "weak",
-    "faith_signal": true,
-    "word_count": 493,
-    "primary_theme": "loneliness",
+    "us_signal": "strong",
+    "faith_signal": false,
+    "word_count": 141,
+    "primary_theme": "doubt_deconstruction",
     "faith_stance": "deconstructing",
     "app_stance": "resistant",
-    "signal_score": 7.637
+    "signal_score": 5.701
   },
   {
     "persona_id": "persona_054",

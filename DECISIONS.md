@@ -188,3 +188,7 @@ Confidence rules:
   age, southern-hemisphere seasons, having moved abroad), a possible minor, an active medical
   or substance crisis with ambiguous self-harm wording, and abuse in a church youth setting
   where the poster may have been a minor. Every replacement is read in full before use.
+- **The self-harm regex is a first pass, not a guarantee:** batch 03 found two posts with the
+  poster's own suicidal thoughts in wording the pattern misses ("no desire to live", "if I end
+  things"). Phrases like "end things" are too common in relationship posts to add to the
+  regex, so these are caught by reading each post and excluded by hand.

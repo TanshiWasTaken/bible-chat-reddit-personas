@@ -59,6 +59,12 @@ MANUAL_EXCLUDE_BATCH_02 = {
     "1veqy8b": "poster has since moved outside the US",
 }
 MANUAL_EXCLUDE.update(MANUAL_EXCLUDE_BATCH_02)
+# Added after reading the source posts for persona_041–060.
+MANUAL_EXCLUDE_BATCH_03 = {
+    "1q1tu5a": "poster's own suicidal thoughts in wording the regex misses ('no desire to live')",
+    "1w32zg9": "poster's own suicidal thoughts in wording the regex misses ('if I end things')",
+}
+MANUAL_EXCLUDE.update(MANUAL_EXCLUDE_BATCH_03)
 
 HELP_RE = re.compile(r"\?|\b(advice|what (do|should) i do|help me|any tips|how do i|please pray)\b", re.I)
 EMOTION_RE = re.compile(
