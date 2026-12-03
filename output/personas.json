@@ -5036,7 +5036,7 @@
       }
     },
     "assumptions": [
-      "Age range derived from 'turned 18 in 2020'; given as a range only.",
+      "Age range derived from when the post says they reached adulthood; given as a range only.",
       "Gender not stated; kept neutral.",
       "Named politicians and claims in the post are not reproduced.",
       "State recorded only as a census region."

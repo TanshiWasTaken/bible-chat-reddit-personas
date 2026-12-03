@@ -16,11 +16,10 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from config import CANDIDATES_PATH, FAITH_SUBS, FILTERED_DIR, RAW_DIR, SOURCE_STATUS_PATH
+from config import CANDIDATES_PATH, FAITH_SUBS, RAW_DIR, SELECTED_PATH, SOURCE_STATUS_PATH
 from io_utils import read_json, read_jsonl, write_json
 import post_filters as pf
 
-SELECTED_PATH = FILTERED_DIR / "selected_100.json"
 N_SELECT = 100
 SEGMENT_TARGETS = {"struggle": 40, "faith_growth": 35, "sceptical": 25}
 MAX_PER_SUBREDDIT = 20     # hard cap; theme/stance balance is a soft penalty below

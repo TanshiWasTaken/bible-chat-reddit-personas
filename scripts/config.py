@@ -11,6 +11,9 @@ CANDIDATES_PATH = FILTERED_DIR / "candidates.json"
 SOURCE_STATUS_PATH = FILTERED_DIR / "source_status.json"
 DOCS_DIR = ROOT / "docs"
 COLLECTION_REPORT_PATH = DOCS_DIR / "collection_report.md"
+SELECTED_PATH = FILTERED_DIR / "selected_100.json"
+OUTPUT_DIR = ROOT / "output"
+PERSONAS_PATH = OUTPUT_DIR / "personas.json"
 
 # Study window (DECISIONS.md D2): start inclusive, end exclusive, UTC.
 WINDOW_START = datetime(2025, 12, 3, tzinfo=timezone.utc)
