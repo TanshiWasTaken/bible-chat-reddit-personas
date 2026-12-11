@@ -35,7 +35,7 @@ scripture chat, daily plans and prayers, and the free tier, 7-day trial and soft
   target, but they show where the product's tone can backfire.
 - **Quality bar:** `scripts/validate_personas.py` passes with no issues. It checks the
   count, uniqueness, the study window, the schema, cue references and PII. Every source URL
-  was confirmed live on 2026-12-04 (DECISIONS.md D11).
+  was confirmed live on 2026-12-11 (DECISIONS.md D11).
 
 ## Key funnel insights
 
