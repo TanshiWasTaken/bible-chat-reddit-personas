@@ -213,8 +213,10 @@ Notes:
   `source_status.json`.
 - **Raw data is never committed:** step 1 must run locally to recreate `data/raw/`
   before steps 1b and 3.
-- **The live check is a snapshot:** re-run `python scripts/check_live.py --all` before
-  handing the personas over. If a source has gone, re-run step 3 and rewrite only the
+- **The live check is a snapshot:** re-run `python scripts/check_live.py --selected` (the
+  100 persona sources) before handing the personas over. A plain run only checks candidates
+  with no recorded status, so it makes no API calls once everything has been checked;
+  `--all` re-checks every fit candidate. If a source has gone, re-run step 3 and rewrite only the
   affected persona.
 
 ## Repository map

@@ -208,8 +208,9 @@ persona_054's source turned out to be deleted, which prompted a full check.
   fields. Author fields come back in responses but are never read or stored. A post whose
   author account is gone but whose text is still visible counts as live.
 - **Fitness first:** to keep API use down, only candidates that already pass every selection
-  filter are checked, and a post with a recorded status is never checked twice
-  (`--all` forces a re-check).
+  filter are checked, and a post with a recorded status is never checked twice.
+  `--selected` re-checks just the 100 persona sources; `--all` re-checks every fit
+  candidate.
 - **What is stored:** `data/filtered/source_status.json` maps post id → `live`, `deleted`,
   `removed` or `unresolved`, plus the check time. `--mark-dead ID,...` records a post
   confirmed gone by hand. `unresolved` is reported, not excluded.
@@ -232,5 +233,9 @@ persona_054's source turned out to be deleted, which prompted a full check.
   rewritten, the same as any other exclusion.
 - **Re-check:** a second check of all 100 selected sources, after the refill, found one more
   post deleted in the meantime (persona_059's); that slot was refilled the same way.
+- **Truncated responses:** under load the bulk lookup returns only part of a batch and lists
+  the rest in `meta.unread_fullnames`. Those posts are asked for again (up to 5 extra
+  passes) rather than sent one by one to the visibility endpoint; any still unread are
+  `unresolved`, and an `unresolved` result never overwrites an earlier status.
 - **Limits:** a check is a snapshot; posts can disappear later. Re-run it before handing the
   personas over.
